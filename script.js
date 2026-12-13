@@ -119,6 +119,10 @@ const translations = {
     appDesc5:
       "Facilita el registro y seguimiento de la asistencia escolar, organiza la información por curso y genera partes e informes para simplificar la gestión institucional.",
     appBtn5: "Ver demo",
+    appName6: "TG Gestión Docente",
+    appBadge6: "Docentes e instituciones educativas",
+    appDesc6: "Organiza cursos, grupos y horarios; registra asistencia, calificaciones y actividad diaria, y genera informes con datos de demostración.",
+    appBtn6: "Ver DEMO",
     feature1: "Años de<br>experiencia",
     feature2: "Atención personalizada",
     feature3Title: "Software",
@@ -234,6 +238,10 @@ const translations = {
     appDesc5:
       "Streamlines school attendance tracking, organizes information by class and generates reports to simplify school administration.",
     appBtn5: "View Demo",
+    appName6: "TG Gestión Docente",
+    appBadge6: "Teachers and educational institutions",
+    appDesc6: "Organize courses, groups, and schedules; record attendance, grades, and daily activity; and generate reports with demo data.",
+    appBtn6: "View DEMO",
     feature1: "Years of<br>experience",
     feature2: "Personalized service",
     feature3Title: "Software",
@@ -349,6 +357,10 @@ const translations = {
     appDesc5:
       "Facilita o registro e o acompanhamento da frequência escolar, organiza as informações por turma e gera relatórios para simplificar a gestão institucional.",
     appBtn5: "Ver demonstração",
+    appName6: "TG Gestión Docente",
+    appBadge6: "Docentes e instituições de ensino",
+    appDesc6: "Organize cursos, grupos e horários; registre frequência, notas e atividades diárias; e gere relatórios com dados de demonstração.",
+    appBtn6: "Ver DEMO",
     feature1: "Anos de<br>experiência",
     feature2: "Atendimento personalizado",
     feature3Title: "Software",
@@ -510,6 +522,14 @@ function setLanguage(lang) {
     translations[lang].appDesc5;
   document.getElementById("app-btn-5").textContent =
     translations[lang].appBtn5;
+  document.getElementById("app-name-6").textContent =
+    translations[lang].appName6;
+  document.getElementById("app-badge-6").textContent =
+    translations[lang].appBadge6;
+  document.getElementById("app-desc-6").textContent =
+    translations[lang].appDesc6;
+  document.getElementById("app-btn-6").textContent =
+    translations[lang].appBtn6;
   document.getElementById("feature-1").innerHTML = translations[lang].feature1;
   document.getElementById("feature-2").textContent =
     translations[lang].feature2;
