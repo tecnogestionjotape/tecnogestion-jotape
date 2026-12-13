@@ -109,7 +109,7 @@ const translations = {
     appDesc3:
       "Gestión de inventario en tiempo real. Controlá entradas, salidas, stock mínimo y movimientos desde cualquier dispositivo.",
     appBtn3: "Ver demo",
-    appName4: "Inscripción a Mesas de Examen",
+    appName4: "S.I.M.E. - Sistema de Inscripción a Mesas de Examen",
     appBadge4: "Escuelas secundarias",
     appDesc4:
       "Sistema digital para que los alumnos se inscriban a mesas de examen de forma autónoma. Simplifica la gestión administrativa y elimina el papeleo.",
@@ -224,7 +224,7 @@ const translations = {
     appDesc3:
       "Real-time inventory management. Track incoming and outgoing products, minimum stock levels and movements from any device.",
     appBtn3: "View Demo",
-    appName4: "Exam Registration",
+    appName4: "S.I.M.E. - Examination Registration System",
     appBadge4: "High Schools",
     appDesc4:
       "Digital system that allows students to register for exams independently, simplify administration and eliminate paperwork.",
@@ -339,7 +339,7 @@ const translations = {
     appDesc3:
       "Gestão de estoque em tempo real. Controle entradas, saídas, estoque mínimo e movimentações de qualquer dispositivo.",
     appBtn3: "Ver demonstração",
-    appName4: "Inscrição em Exames",
+    appName4: "S.I.M.E. - Sistema de Inscrição para Exames",
     appBadge4: "Escolas Secundárias",
     appDesc4:
       "Sistema digital para que os alunos se inscrevam nos exames de forma autônoma. Simplifica a gestão administrativa e elimina a papelada.",
