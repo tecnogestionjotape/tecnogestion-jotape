@@ -1050,6 +1050,12 @@ h1 span {
   color: white;
 }
 
+#app-name-4,
+#app-name-5 {
+  white-space: pre-line;
+  line-height: 1.3;
+}
+
 .app-badge {
   display: inline-block;
 

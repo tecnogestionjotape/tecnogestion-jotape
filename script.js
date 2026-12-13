@@ -109,12 +109,12 @@ const translations = {
     appDesc3:
       "Gestión de inventario en tiempo real. Controlá entradas, salidas, stock mínimo y movimientos desde cualquier dispositivo.",
     appBtn3: "Ver demo",
-    appName4: "S.I.M.E. - Sistema de Inscripción a Mesas de Examen",
+    appName4: "S.I.M.E.\nSistema de Inscripción a Mesas de Examen",
     appBadge4: "Escuelas secundarias",
     appDesc4:
       "Sistema digital para que los alumnos se inscriban a mesas de examen de forma autónoma. Simplifica la gestión administrativa y elimina el papeleo.",
     appBtn4: "Ver demo",
-    appName5: "Si.R.A. — Registro de Asistencia",
+    appName5: "Si.R.A.\nSistema de Registro de Asistencia",
     appBadge5: "Instituciones educativas",
     appDesc5:
       "Facilita el registro y seguimiento de la asistencia escolar, organiza la información por curso y genera partes e informes para simplificar la gestión institucional.",
@@ -224,12 +224,12 @@ const translations = {
     appDesc3:
       "Real-time inventory management. Track incoming and outgoing products, minimum stock levels and movements from any device.",
     appBtn3: "View Demo",
-    appName4: "S.I.M.E. - Examination Registration System",
+    appName4: "S.I.M.E.\nExamination Registration System",
     appBadge4: "High Schools",
     appDesc4:
       "Digital system that allows students to register for exams independently, simplify administration and eliminate paperwork.",
     appBtn4: "View Demo",
-    appName5: "Si.R.A. — Attendance Management",
+    appName5: "Si.R.A.\nAttendance Recording System",
     appBadge5: "Educational institutions",
     appDesc5:
       "Streamlines school attendance tracking, organizes information by class and generates reports to simplify school administration.",
@@ -339,12 +339,12 @@ const translations = {
     appDesc3:
       "Gestão de estoque em tempo real. Controle entradas, saídas, estoque mínimo e movimentações de qualquer dispositivo.",
     appBtn3: "Ver demonstração",
-    appName4: "S.I.M.E. - Sistema de Inscrição para Exames",
+    appName4: "S.I.M.E.\nSistema de Inscrição para Exames",
     appBadge4: "Escolas Secundárias",
     appDesc4:
       "Sistema digital para que os alunos se inscrevam nos exames de forma autônoma. Simplifica a gestão administrativa e elimina a papelada.",
     appBtn4: "Ver demonstração",
-    appName5: "Si.R.A. — Registro de Frequência",
+    appName5: "Si.R.A.\nSistema de Registro de Frequência",
     appBadge5: "Instituições de ensino",
     appDesc5:
       "Facilita o registro e o acompanhamento da frequência escolar, organiza as informações por turma e gera relatórios para simplificar a gestão institucional.",
