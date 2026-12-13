@@ -114,6 +114,11 @@ const translations = {
     appDesc4:
       "Sistema digital para que los alumnos se inscriban a mesas de examen de forma autónoma. Simplifica la gestión administrativa y elimina el papeleo.",
     appBtn4: "Ver demo",
+    appName5: "Si.R.A. — Registro de Asistencia",
+    appBadge5: "Instituciones educativas",
+    appDesc5:
+      "Facilita el registro y seguimiento de la asistencia escolar, organiza la información por curso y genera partes e informes para simplificar la gestión institucional.",
+    appBtn5: "Ver demo",
     feature1: "Años de<br>experiencia",
     feature2: "Atención personalizada",
     feature3Title: "Software",
@@ -224,6 +229,11 @@ const translations = {
     appDesc4:
       "Digital system that allows students to register for exams independently, simplify administration and eliminate paperwork.",
     appBtn4: "View Demo",
+    appName5: "Si.R.A. — Attendance Management",
+    appBadge5: "Educational institutions",
+    appDesc5:
+      "Streamlines school attendance tracking, organizes information by class and generates reports to simplify school administration.",
+    appBtn5: "View Demo",
     feature1: "Years of<br>experience",
     feature2: "Personalized service",
     feature3Title: "Software",
@@ -334,6 +344,11 @@ const translations = {
     appDesc4:
       "Sistema digital para que os alunos se inscrevam nos exames de forma autônoma. Simplifica a gestão administrativa e elimina a papelada.",
     appBtn4: "Ver demonstração",
+    appName5: "Si.R.A. — Registro de Frequência",
+    appBadge5: "Instituições de ensino",
+    appDesc5:
+      "Facilita o registro e o acompanhamento da frequência escolar, organiza as informações por turma e gera relatórios para simplificar a gestão institucional.",
+    appBtn5: "Ver demonstração",
     feature1: "Anos de<br>experiência",
     feature2: "Atendimento personalizado",
     feature3Title: "Software",
@@ -487,6 +502,14 @@ function setLanguage(lang) {
   document.getElementById("app-desc-4").textContent =
     translations[lang].appDesc4;
   document.getElementById("app-btn-4").textContent = translations[lang].appBtn4;
+  document.getElementById("app-name-5").textContent =
+    translations[lang].appName5;
+  document.getElementById("app-badge-5").textContent =
+    translations[lang].appBadge5;
+  document.getElementById("app-desc-5").textContent =
+    translations[lang].appDesc5;
+  document.getElementById("app-btn-5").textContent =
+    translations[lang].appBtn5;
   document.getElementById("feature-1").innerHTML = translations[lang].feature1;
   document.getElementById("feature-2").textContent =
     translations[lang].feature2;
