@@ -2643,3 +2643,22 @@ footer,
     align-items: center;
   }
 }
+
+
+/* Footer compacto y aviso de propiedad intelectual */
+.footer-links { flex-wrap: nowrap; white-space: nowrap; gap: clamp(8px, 1.4vw, 20px); }
+.footer-links a, .footer-links .footer-about-button { flex: 0 0 auto; font-size: .88rem; }
+.footer-links .footer-about-button { padding: 0; border: 0; background: none; color: var(--text-gray); font-weight: 600; font-family: inherit; cursor: pointer; transition: .3s; }
+.footer-links .footer-about-button:hover { color: var(--orange); }
+.ip-dialog { width: min(92vw, 620px); margin: auto; padding: 0; border: 1px solid rgba(255,255,255,.14); border-radius: 18px; color: white; background: #071326; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
+.ip-dialog::backdrop { background: rgba(0,5,14,.78); backdrop-filter: blur(5px); }
+.ip-dialog-content { position: relative; padding: 34px; }
+.ip-dialog-kicker { margin-bottom: 8px; color: var(--blue-cyan); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+.ip-dialog h2 { margin: 0 34px 18px 0; font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.ip-dialog p:not(.ip-dialog-kicker) { margin: 0 0 14px; color: var(--text-gray); line-height: 1.65; }
+.ip-dialog-close { position: absolute; top: 14px; right: 16px; width: 36px; height: 36px; border: 1px solid var(--border-color); border-radius: 50%; color: white; background: rgba(255,255,255,.06); font-size: 1.4rem; cursor: pointer; }
+@media (max-width: 600px) {
+  .footer-links { max-width: 100%; justify-content: center; overflow-x: auto; gap: 10px; scrollbar-width: thin; }
+  .footer-links a, .footer-links .footer-about-button { font-size: .72rem; }
+  .ip-dialog-content { padding: 28px 22px; }
+}
