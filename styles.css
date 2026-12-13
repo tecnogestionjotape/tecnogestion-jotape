@@ -2602,3 +2602,44 @@ footer,
     margin-right: 12px;
   }
 }
+
+
+/* Identidad TecnoGestión JotaPe — nuevo logotipo */
+.site-logo {
+  display: block;
+  box-sizing: border-box;
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.header-site-logo {
+  width: 180px;
+  max-width: 100%;
+}
+
+.footer-brand {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.footer-site-logo {
+  width: min(280px, 100%);
+}
+
+.footer-brand > p {
+  margin: 0;
+  max-width: 360px;
+}
+
+@media (max-width: 600px) {
+  header .header-site-logo {
+    width: clamp(104px, 32vw, 145px);
+  }
+
+  .footer-brand {
+    align-items: center;
+  }
+}
