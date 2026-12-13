@@ -1,6 +1,12 @@
 console.log("TecnoGestión JotaPe cargado correctamente");
 // Referencia al botón de volver arriba
 const backToTopBtn = document.getElementById("scroll-to-top");
+const ipDialog = document.getElementById("ip-dialog");
+document.getElementById("footer-link-ip").addEventListener("click", () => ipDialog.showModal());
+document.getElementById("ip-close").addEventListener("click", () => ipDialog.close());
+ipDialog.addEventListener("click", (event) => {
+  if (event.target === ipDialog) ipDialog.close();
+});
 // Control del scroll unificado (Header + Botón)
 window.addEventListener("scroll", function () {
   const header = document.querySelector("header");
@@ -104,11 +110,11 @@ const translations = {
     appDesc2:
       "Seguimiento automatizado de fechas de vencimiento de productos. Alertas preventivas para evitar pérdidas y garantizar el cumplimiento normativo.",
     appBtn2: "Ver demo",
-    appName3: "Control de Stock",
-    appBadge3: "Comercios y depósitos",
+    appName3: "Cartelería Digital para Farmacias",
+    appBadge3: "Farmacia Marconetti · Bella Italia",
     appDesc3:
-      "Gestión de inventario en tiempo real. Controlá entradas, salidas, stock mínimo y movimientos desde cualquier dispositivo.",
-    appBtn3: "Ver demo",
+      "Administrá promociones y visualizá cómo se muestran en la pantalla del local. DEMO con contenido ficticio y cambios temporales.",
+    appBtn3: "Ver DEMO",
     appName4: "S.I.M.E.\nSistema de Inscripción a Mesas de Examen",
     appBadge4: "Escuelas secundarias",
     appDesc4:
@@ -161,6 +167,12 @@ const translations = {
     footerLinkSoftware: "Software",
     footerLinkAbout: "Sobre mí",
     footerLinkContact: "Contacto",
+    footerLinkIP: "Acerca de…",
+    footerCopy: "© 2026 TecnoGestión JotaPe · Rafaela · Santa Fe · Argentina",
+    ipTitle: "Acerca de TecnoGestión JotaPe",
+    ipClose: "Cerrar",
+    ipText1: "El contenido original de este sitio y el software desarrollado por TecnoGestión JotaPe pertenecen a su titular, salvo que se indique expresamente otra titularidad.",
+    ipText2: "Las marcas y recursos de terceros pertenecen a sus respectivos titulares. Las demostraciones son ilustrativas; las condiciones de uso de cada producto se acuerdan por separado.",
     footerSlogan: "+ de 20 años transformando tecnología en soluciones.",
   },
   en: {
@@ -223,11 +235,11 @@ const translations = {
     appDesc2:
       "Automated monitoring of product expiration dates. Preventive alerts to avoid losses and ensure regulatory compliance.",
     appBtn2: "View Demo",
-    appName3: "Inventory Control",
-    appBadge3: "Businesses & Warehouses",
+    appName3: "Digital Signage for Pharmacies",
+    appBadge3: "Farmacia Marconetti · Bella Italia",
     appDesc3:
-      "Real-time inventory management. Track incoming and outgoing products, minimum stock levels and movements from any device.",
-    appBtn3: "View Demo",
+      "Manage promotions and preview how they appear on the store screen. DEMO with fictional content and temporary changes.",
+    appBtn3: "View DEMO",
     appName4: "E.R.S.\nExamination Registration System",
     appBadge4: "High Schools",
     appDesc4:
@@ -280,6 +292,12 @@ const translations = {
     footerLinkSoftware: "Software",
     footerLinkAbout: "About Me",
     footerLinkContact: "Contact",
+    footerLinkIP: "About…",
+    footerCopy: "© 2026 TecnoGestión JotaPe · Rafaela · Santa Fe · Argentina",
+    ipTitle: "About TecnoGestión JotaPe",
+    ipClose: "Close",
+    ipText1: "The original content on this website and software developed by TecnoGestión JotaPe belong to their owner unless another ownership is expressly stated.",
+    ipText2: "Third-party names, trademarks and resources belong to their respective owners. Demonstrations are illustrative; each product's terms of use are agreed separately.",
     footerSlogan: "20+ years transforming technology into solutions.",
   },
   pt: {
@@ -342,11 +360,11 @@ const translations = {
     appDesc2:
       "Monitoramento automatizado das datas de validade dos produtos. Alertas preventivos para evitar perdas e garantir conformidade regulatória.",
     appBtn2: "Ver demonstração",
-    appName3: "Controle de Estoque",
-    appBadge3: "Comércios e Depósitos",
+    appName3: "Sinalização Digital para Farmácias",
+    appBadge3: "Farmacia Marconetti · Bella Italia",
     appDesc3:
-      "Gestão de estoque em tempo real. Controle entradas, saídas, estoque mínimo e movimentações de qualquer dispositivo.",
-    appBtn3: "Ver demonstração",
+      "Gerencie promoções e visualize como aparecem na tela da loja. DEMONSTRAÇÃO com conteúdo fictício e alterações temporárias.",
+    appBtn3: "Ver DEMO",
     appName4: "S.I.P.E.\nSistema de Inscrição para Exames",
     appBadge4: "Escolas Secundárias",
     appDesc4:
@@ -399,6 +417,12 @@ const translations = {
     footerLinkSoftware: "Software",
     footerLinkAbout: "Sobre Mim",
     footerLinkContact: "Contato",
+    footerLinkIP: "Sobre…",
+    footerCopy: "© 2026 TecnoGestión JotaPe · Rafaela · Santa Fe · Argentina",
+    ipTitle: "Sobre a TecnoGestión JotaPe",
+    ipClose: "Fechar",
+    ipText1: "O conteúdo original deste site e o software desenvolvido pela TecnoGestión JotaPe pertencem ao seu titular, salvo indicação expressa de outra titularidade.",
+    ipText2: "Nomes, marcas e recursos de terceiros pertencem aos respectivos titulares. As demonstrações são ilustrativas; as condições de uso de cada produto são acordadas separadamente.",
     footerSlogan: "Mais de 20 anos transformando tecnologia em soluções.",
   },
 };
@@ -507,6 +531,12 @@ function setLanguage(lang) {
   document.getElementById("app-desc-3").textContent =
     translations[lang].appDesc3;
   document.getElementById("app-btn-3").textContent = translations[lang].appBtn3;
+  document.getElementById("footer-link-ip").textContent = translations[lang].footerLinkIP;
+  document.getElementById("footer-copy").textContent = translations[lang].footerCopy;
+  document.getElementById("ip-title").textContent = translations[lang].ipTitle;
+  document.getElementById("ip-close").setAttribute("aria-label", translations[lang].ipClose);
+  document.getElementById("ip-text-1").textContent = translations[lang].ipText1;
+  document.getElementById("ip-text-2").textContent = translations[lang].ipText2;
   document.getElementById("app-name-4").textContent =
     translations[lang].appName4;
   document.getElementById("app-badge-4").textContent =
