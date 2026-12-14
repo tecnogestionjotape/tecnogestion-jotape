@@ -93,9 +93,9 @@ const translations = {
     serviceTitle6: "Recuperación de Datos",
     serviceDesc6:
       "Protocolos de emergencia para el salvamento y extracción de información valiosa desde discos rígidos, SSD's o memorias dañadas. Tu tranquilidad es prioridad.",
-    swTagline: "TECNO GESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Tecnología al servicio de las personas",
-    swDesc: `<p>Soy Juan Pablo, de <strong>TecnoGestión JotaPe</strong>, e integro <strong>UJ Automatizaciones</strong> junto con Ulises. Combinamos desarrollo de sistemas a medida, automatización e inteligencia artificial para atender necesidades concretas de empresas, comercios e instituciones.</p><p>Primero analizamos cómo trabaja cada equipo; después diseñamos e implementamos soluciones que se integran a sus procesos. Usamos IA cuando aporta una mejora real y acompañamos la puesta en marcha para que la tecnología resulte útil en el trabajo cotidiano.</p>`,
+    swTagline: `TecnoGestión JotaPe + <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a>`,
+    swTitle: "Sistemas a medida y automatización de procesos<br><span>en Rafaela y la región</span>",
+    swDesc: `<p>Somos Juan Pablo y Ulises, un equipo local que trabaja con comercios, consultorios, instituciones y empresas. Ofrecemos trato directo y acompañamiento continuo, desde el primer análisis hasta la puesta en marcha.</p><div class="sw-method"><h3>Nuestro método</h3><ol class="sw-method-list"><li><strong>Relevamiento:</strong> analizamos cómo trabaja su equipo y dónde se pierde tiempo.</li><li><strong>Diseño y desarrollo:</strong> construimos una solución adaptada a esos procesos, sin forzarlos a usar un sistema genérico.</li><li><strong>Implementación y soporte:</strong> ponemos en marcha el sistema, capacitamos al personal y damos seguimiento posterior.</li></ol></div><p class="sw-ai-note">Incorporamos inteligencia artificial solo cuando aporta una mejora concreta y medible.</p><div class="sw-contact"><strong>Hablemos de su proyecto</strong><a class="sw-contact-link whatsapp" href="https://wa.me/5493492664153?text=Hola%2C%20quiero%20conversar%20sobre%20un%20proyecto." data-whatsapp-link target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a class="sw-contact-link meeting" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0GheDChQ-KvepslWkY7w5EiXNtGLU957lTiqtzMfBZ4tQxPuvzPEIRSxZU7AQ4qORJe2WmrFwT?gv=true" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Agendar reunión</a></div>`,
     swAppsTitle: "Algunos de nuestros desarrollos",
     swEducationTitle: "Software para instituciones educativas",
     swBusinessTitle: "Software para empresas o comercios",
@@ -219,9 +219,9 @@ const translations = {
     serviceTitle6: "Data Recovery",
     serviceDesc6:
       "Emergency procedures for recovering valuable information from hard drives, SSDs and damaged storage devices. Your peace of mind is our priority.",
-    swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Technology in service of people",
-    swDesc: `<p>I'm Juan Pablo, from <strong>TecnoGestión JotaPe</strong>, and I am part of <strong>UJ Automatizaciones</strong> alongside Ulises. We combine custom software development, automation and artificial intelligence to address real needs in businesses, shops and institutions.</p><p>We first learn how each team works, then design and implement solutions that fit its processes. We use AI where it adds real value and support implementation so the technology is useful in everyday work.</p>`,
+    swTagline: `TecnoGestión JotaPe + <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a>`,
+    swTitle: "Custom systems and process automation<br><span>in Rafaela and the region</span>",
+    swDesc: `<p>We are Juan Pablo and Ulises, a local team serving shops, clinics, institutions and businesses. We offer direct communication and ongoing support, from the initial review through launch.</p><div class="sw-method"><h3>Our approach</h3><ol class="sw-method-list"><li><strong>Discovery:</strong> we look at how your team works and where time is being lost.</li><li><strong>Design and development:</strong> we build a solution around those workflows instead of forcing a generic system on your team.</li><li><strong>Implementation and support:</strong> we set up the system, train your staff and provide follow-up support.</li></ol></div><p class="sw-ai-note">We use artificial intelligence only when it provides a concrete, measurable improvement.</p><div class="sw-contact"><strong>Let’s talk about your project</strong><a class="sw-contact-link whatsapp" href="https://wa.me/5493492664153?text=Hello%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a class="sw-contact-link meeting" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0GheDChQ-KvepslWkY7w5EiXNtGLU957lTiqtzMfBZ4tQxPuvzPEIRSxZU7AQ4qORJe2WmrFwT?gv=true" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Schedule a meeting</a></div>`,
     swAppsTitle: "Some of our developments",
     swEducationTitle: "Software for educational institutions",
     swBusinessTitle: "Software for businesses and shops",
@@ -345,9 +345,9 @@ const translations = {
     serviceTitle6: "Recuperação de Dados",
     serviceDesc6:
       "Procedimentos de emergência para recuperar informações valiosas de HDs, SSDs e dispositivos danificados. Sua tranquilidade é nossa prioridade.",
-    swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Tecnologia a serviço das pessoas",
-    swDesc: `<p>Sou Juan Pablo, da <strong>TecnoGestión JotaPe</strong>, e faço parte da <strong>UJ Automatizaciones</strong> junto com Ulises. Combinamos desenvolvimento de sistemas sob medida, automação e inteligência artificial para atender necessidades concretas de empresas, comércios e instituições.</p><p>Primeiro entendemos como cada equipe trabalha; depois projetamos e implementamos soluções integradas aos seus processos. Usamos IA quando ela traz uma melhoria real e acompanhamos a implementação para que a tecnologia seja útil no dia a dia.</p>`,
+    swTagline: `TecnoGestión JotaPe + <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a>`,
+    swTitle: "Sistemas sob medida e automação de processos<br><span>em Rafaela e na região</span>",
+    swDesc: `<p>Somos Juan Pablo e Ulises, uma equipe local que atende comércios, consultórios, instituições e empresas. Oferecemos contato direto e acompanhamento contínuo, da análise inicial à entrada em funcionamento.</p><div class="sw-method"><h3>Nosso método</h3><ol class="sw-method-list"><li><strong>Levantamento:</strong> analisamos como sua equipe trabalha e onde há perda de tempo.</li><li><strong>Projeto e desenvolvimento:</strong> criamos uma solução adaptada a esses processos, sem forçar o uso de um sistema genérico.</li><li><strong>Implementação e suporte:</strong> colocamos o sistema em funcionamento, capacitamos a equipe e fazemos o acompanhamento posterior.</li></ol></div><p class="sw-ai-note">Usamos inteligência artificial somente quando ela traz uma melhoria concreta e mensurável.</p><div class="sw-contact"><strong>Vamos conversar sobre seu projeto</strong><a class="sw-contact-link whatsapp" href="https://wa.me/5493492664153?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a class="sw-contact-link meeting" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0GheDChQ-KvepslWkY7w5EiXNtGLU957lTiqtzMfBZ4tQxPuvzPEIRSxZU7AQ4qORJe2WmrFwT?gv=true" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Agendar reunião</a></div>`,
     swAppsTitle: "Alguns dos nossos desenvolvimentos",
     swEducationTitle: "Software para instituições de ensino",
     swBusinessTitle: "Software para empresas ou comércios",
@@ -687,7 +687,7 @@ function setLanguage(lang) {
     translations[lang].serviceTitle6;
   document.getElementById("service-desc-6").textContent =
     translations[lang].serviceDesc6;
-  document.getElementById("sw-tagline").textContent =
+  document.getElementById("sw-tagline").innerHTML =
     translations[lang].swTagline;
   document.getElementById("sw-title").innerHTML = translations[lang].swTitle;
   document.getElementById("sw-desc").innerHTML = translations[lang].swDesc;

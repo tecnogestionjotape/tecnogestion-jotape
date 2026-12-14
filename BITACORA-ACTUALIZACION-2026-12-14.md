@@ -21,6 +21,8 @@
 - La sección de software explica qué aporta TecnoGestión JotaPe y qué tareas automatizan Juan y Ulises en UJ, y cómo trabajan juntos en proyectos que requieren ambas partes.
 - La explicación se actualizó en español, inglés y portugués. Se cambió la versión de los enlaces CSS y JavaScript para que los navegadores descarguen los archivos actualizados.
 - Se ajustó el texto con foco en tecnología al servicio de las personas, desarrollo de sistemas a medida, automatización e IA aplicada cuando aporta valor, evitando repetir la misma idea entre título y descripción.
+- Se reemplazó la sección de software por la presentación de TecnoGestión JotaPe + UJ Automatizaciones con su método, criterio de uso de IA y accesos a WhatsApp y agenda. El nombre comercial se normalizó como «TecnoGestión JotaPe» en todas las páginas.
+- Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Se añadió un gorro navideño decorativo superpuesto a los logotipos del encabezado y el pie.
 
 ## Pendientes que requieren datos o configuración externa
 
