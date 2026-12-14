@@ -15,6 +15,12 @@
 - Se crearon demos independientes de seguimiento de reparaciones y Control de Vencimientos con información ficticia. No consultan ni modifican las bases reales.
 - Se incorporaron preguntas frecuentes, una página de privacidad, metadatos sociales con imagen 1200×630 y un sitemap actualizado.
 
+## Aclaración de la presentación de UJ Automatizaciones
+
+- Juan Pablo Magario también integra UJ Automatizaciones junto con Ulises; las iniciales U y J corresponden a sus nombres.
+- La sección de software explica qué aporta TecnoGestión JotaPe y qué tareas automatizan Juan y Ulises en UJ, y cómo trabajan juntos en proyectos que requieren ambas partes.
+- La explicación se actualizó en español, inglés y portugués. Se cambió la versión de los enlaces CSS y JavaScript para que los navegadores descarguen los archivos actualizados.
+
 ## Pendientes que requieren datos o configuración externa
 
 - Para publicar un mapa, domicilio u horarios hace falta confirmar la dirección/zona exacta y el horario real. El sitio informa Rafaela y zona, sin inventar una sede.
