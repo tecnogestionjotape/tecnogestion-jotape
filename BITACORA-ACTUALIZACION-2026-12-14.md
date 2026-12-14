@@ -23,7 +23,7 @@
 - Se ajustó el texto con foco en tecnología al servicio de las personas, desarrollo de sistemas a medida, automatización e IA aplicada cuando aporta valor, evitando repetir la misma idea entre título y descripción.
 - Se reemplazó la sección de software por la presentación de TecnoGestión JotaPe + UJ Automatizaciones con su método, criterio de uso de IA y accesos a WhatsApp y agenda. El nombre comercial se normalizó como «TecnoGestión JotaPe» en todas las páginas.
 - Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Se añadió un gorro navideño decorativo superpuesto a los logotipos del encabezado y el pie.
-- Se ajustó la posición y el tamaño del gorro para que acompañe el extremo superior derecho del logo sin cubrir el nombre.
+- Se ajustó la posición y el tamaño del gorro para que acompañe el extremo superior derecho del logo sin cubrir el nombre; el mismo detalle se aplica al encabezado y al pie.
 
 ## Pendientes que requieren datos o configuración externa
 
