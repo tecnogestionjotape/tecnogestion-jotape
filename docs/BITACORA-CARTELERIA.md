@@ -47,3 +47,11 @@
 - Las tarjetas usan tres columnas en escritorio, dos en tabletas y una en celulares; se redujo ligeramente su relleno para dar espacio al conjunto.
 - Añadidos subtítulos traducidos al español, inglés y portugués; se conservaron las traducciones de cada tarjeta y todos sus enlaces.
 - No se alteraron aplicaciones, destinos ni contenido de las demostraciones.
+
+
+## 2026-12-14 — Equilibrio visual de las tarjetas
+
+- Se condensaron las descripciones de las seis demos para que mantengan una extensión visual similar sin perder su propósito.
+- Reservado un alto mínimo de dos líneas para las descripciones, de modo que los botones queden alineados sin recortar texto.
+- Actualizadas las descripciones en español, inglés y portugués; actualizadas las versiones de caché de CSS y JavaScript.
+- Se conserva la grilla responsive de tres columnas en escritorio, dos en tabletas y una en celulares.
