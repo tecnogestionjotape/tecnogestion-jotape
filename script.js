@@ -93,11 +93,9 @@ const translations = {
     serviceTitle6: "Recuperación de Datos",
     serviceDesc6:
       "Protocolos de emergencia para el salvamento y extracción de información valiosa desde discos rígidos, SSD's o memorias dañadas. Tu tranquilidad es prioridad.",
-    swTagline: "SOFTWARE & AUTOMATIZACIÓN",
-    swTitle:
-      "Desarrollamos el software<br><span>que tu negocio necesita</span>",
-    swDesc:
-      'Junto a <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, diseñamos y desarrollamos soluciones de software completamente a medida. Eliminamos las tareas repetitivas, automatizamos procesos y liberamos a tu equipo para que pueda enfocarse en lo que realmente importa: hacer crecer tu negocio.',
+    swTagline: "TECNO GESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
+    swTitle: "Software y automatización<br><span>en equipo para tu negocio</span>",
+    swDesc: `<p><strong>TecnoGestión JotaPe</strong> es la marca de Juan Pablo Magario, Técnico Electrónico y en Informática de Gestión. Juan también integra <strong>UJ Automatizaciones</strong> junto con Ulises: la U y la J de sus nombres forman UJ.</p><p>Desde TecnoGestión, Juan desarrolla software y sistemas a medida. En UJ, Juan y Ulises automatizan tareas e integran herramientas como WhatsApp y calendarios. Cuando un proyecto necesita ambas cosas, trabajan en conjunto: entienden el proceso, diseñan e implementan la solución y acompañan su puesta en marcha.</p>`,
     swAppsTitle: "Algunos de nuestros desarrollos",
     swEducationTitle: "Software para instituciones educativas",
     swBusinessTitle: "Software para empresas o comercios",
@@ -221,10 +219,9 @@ const translations = {
     serviceTitle6: "Data Recovery",
     serviceDesc6:
       "Emergency procedures for recovering valuable information from hard drives, SSDs and damaged storage devices. Your peace of mind is our priority.",
-    swTagline: "SOFTWARE & AUTOMATION",
-    swTitle: "We develop the software<br><span>your business needs</span>",
-    swDesc:
-      'Together with <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, we design and develop fully customized software solutions. We eliminate repetitive tasks, automate processes and free your team to focus on what really matters: your business growth.',
+    swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
+    swTitle: "Software and automation<br><span>working as one team</span>",
+    swDesc: `<p><strong>TecnoGestión JotaPe</strong> is Juan Pablo Magario's technology brand. Juan is an Electronics Technician and IT Management Technician, and he is also part of <strong>UJ Automatizaciones</strong> with Ulises—the U and J come from their first names.</p><p>Through TecnoGestión, Juan develops custom software and management systems. At UJ, Juan and Ulises automate tasks and connect tools such as WhatsApp and calendars. When a project needs both, they map the workflow, build and connect what is needed, and support the rollout.</p>`,
     swAppsTitle: "Some of our developments",
     swEducationTitle: "Software for educational institutions",
     swBusinessTitle: "Software for businesses and shops",
@@ -348,10 +345,9 @@ const translations = {
     serviceTitle6: "Recuperação de Dados",
     serviceDesc6:
       "Procedimentos de emergência para recuperar informações valiosas de HDs, SSDs e dispositivos danificados. Sua tranquilidade é nossa prioridade.",
-    swTagline: "SOFTWARE & AUTOMAÇÃO",
-    swTitle: "Desenvolvemos o software<br><span>que sua empresa precisa</span>",
-    swDesc:
-      'Junto com <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, projetamos e desenvolvemos soluções de software totalmente personalizadas. Eliminamos tarefas repetitivas, automatizamos processos e liberamos sua equipe para focar no que realmente importa: fazer seu negócio crescer.',
+    swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
+    swTitle: "Software e automação<br><span>em equipe para seu negócio</span>",
+    swDesc: `<p><strong>TecnoGestión JotaPe</strong> é a marca de tecnologia de Juan Pablo Magario, Técnico Eletrônico e em Informática de Gestão. Juan também faz parte da <strong>UJ Automatizaciones</strong> junto com Ulises: a U e a J vêm das iniciais dos nomes deles.</p><p>Na TecnoGestión, Juan desenvolve software e sistemas sob medida. Na UJ, Juan e Ulises automatizam tarefas e conectam ferramentas como WhatsApp e calendários. Quando um projeto precisa das duas coisas, eles trabalham juntos: entendem o processo, criam e implementam a solução e acompanham sua entrada em funcionamento.</p>`,
     swAppsTitle: "Alguns dos nossos desenvolvimentos",
     swEducationTitle: "Software para instituições de ensino",
     swBusinessTitle: "Software para empresas ou comércios",
@@ -454,7 +450,6 @@ Object.assign(translations.es, {
   serviceDesc5: "Diseño y ajuste de soluciones electrónicas y automatismos para tareas concretas. Del problema al prototipo, con una explicación clara de lo que hace cada parte.",
   serviceTitle6: "Recuperación de datos",
   serviceDesc6: "Evaluamos discos y dispositivos con fallas para determinar si es posible recuperar archivos. Revisamos cada caso antes de prometer un resultado.",
-  swDesc: 'TecnoGestión JotaPe trabaja en colaboración con <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> en proyectos de software y automatización. Adaptamos cada solución al proceso real: menos carga repetida, mejor seguimiento y más claridad para decidir.',
   appName2: "Control de Vencimientos",
   appBadge2: "Farmacia Marconetti · Vila",
   appDesc2: "Un registro consultable para cargar, buscar y revisar las fechas de vencimiento de los medicamentos.",
@@ -496,7 +491,6 @@ Object.assign(translations.en, {
   serviceDesc5: "Design and tuning of electronic solutions and automation for specific tasks, from the problem to a working prototype.",
   serviceTitle6: "Data recovery assessment",
   serviceDesc6: "We assess faulty drives and devices to determine whether files can be recovered. Each case is reviewed before promising an outcome.",
-  swDesc: 'TecnoGestión JotaPe collaborates with <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> on software and automation projects. We shape each solution around real workflows: less repetitive work, better tracking and clearer decisions.',
   appBadge2: "Farmacia Marconetti · Vila",
   appDesc2: "A searchable register to enter, find and review medicine expiration dates.",
   appBtn2: "Try demo",
@@ -536,7 +530,6 @@ Object.assign(translations.pt, {
   serviceDesc5: "Projeto e ajuste de soluções eletrônicas e automatismos para tarefas específicas, do problema ao protótipo.",
   serviceTitle6: "Avaliação para recuperação de dados",
   serviceDesc6: "Avaliamos discos e dispositivos com falhas para determinar se é possível recuperar arquivos. Cada caso é analisado antes de prometer um resultado.",
-  swDesc: 'TecnoGestión JotaPe trabalha em colaboração com <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> em projetos de software e automação. Adaptamos cada solução ao processo real: menos tarefas repetidas, melhor acompanhamento e mais clareza para decidir.',
   appBadge2: "Farmacia Marconetti · Vila",
   appDesc2: "Um registro pesquisável para cadastrar, localizar e consultar as datas de validade dos medicamentos.",
   appBtn2: "Testar demonstração",

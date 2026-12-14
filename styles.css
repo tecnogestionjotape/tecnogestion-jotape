@@ -2793,3 +2793,9 @@ footer,
 .linux-more:hover { color:#fff; }
 @media (max-width: 900px) { .linux-more { grid-column:2; justify-self:start; } }
 @media (max-width: 600px) { .linux-more { grid-column:auto; justify-self:stretch; justify-content:center; } }
+
+/* Texto legible y relación explícita entre TecnoGestión JotaPe y UJ. */
+.software-left .sw-title,
+.software-left .sw-desc { max-width: 820px; }
+.software-left .sw-desc p { margin: 0 0 14px; }
+.software-left .sw-desc p:last-child { margin-bottom: 0; }
