@@ -22,10 +22,11 @@
 - La explicación se actualizó en español, inglés y portugués. Se cambió la versión de los enlaces CSS y JavaScript para que los navegadores descarguen los archivos actualizados.
 - Se ajustó el texto con foco en tecnología al servicio de las personas, desarrollo de sistemas a medida, automatización e IA aplicada cuando aporta valor, evitando repetir la misma idea entre título y descripción.
 - Se reemplazó la sección de software por la presentación de TecnoGestión JotaPe + UJ Automatizaciones con su método, criterio de uso de IA y accesos a WhatsApp y agenda. El nombre comercial se normalizó como «TecnoGestión JotaPe» en todas las páginas.
-- Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Se añadió un gorro navideño decorativo superpuesto a los logotipos del encabezado y el pie.
-- Se ajustó la posición, el tamaño y la inclinación hacia la derecha del gorro para que parezca apoyado sobre el extremo superior del logo sin cubrir el nombre; el mismo detalle se aplica al encabezado y al pie.
+- Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Para la temporada de Navidad se utiliza el logotipo estacional provisto por Juan Pablo en el encabezado y el pie.
+- Se retiró el gorro decorativo superpuesto para evitar duplicarlo: el gorro ya forma parte del logotipo navideño.
 - Se amplió el contenido de la sección de software y se rediseñó «Nuestro método» en tres tarjetas numeradas en paralelo para aprovechar el ancho disponible y mejorar la lectura.
 - Se reforzó la presentación del equipo, se dio ancho completo y más peso visual al aviso sobre IA y se igualaron el tamaño y el contraste de los botones de WhatsApp y agenda.
+- Se reemplazó el texto de presentación del equipo por la redacción aprobada por Juan Pablo y se actualizó su contenido equivalente en inglés y portugués.
 
 ## Pendientes que requieren datos o configuración externa
 

@@ -2893,23 +2893,8 @@ footer,
 .sw-contact-link.meeting { background: rgba(255,255,255,.06); }
 .sw-contact-link.meeting:hover { background: rgba(255,255,255,.12); }
 
-/* Gorro navideño superpuesto en los dos logotipos del sitio. */
-.logo-with-hat { position: relative; }
 .footer-logo-wrap { position: relative; display: inline-block; width: min(280px, 100%); line-height: 0; }
 .footer-logo-wrap .footer-site-logo { width: 100%; }
-.santa-hat {
-  position: absolute;
-  z-index: 2;
-  top: -8%;
-  right: -15%;
-  width: 25%;
-  height: auto;
-  transform: rotate(18deg);
-  transform-origin: 40% 70%;
-  pointer-events: none;
-  filter: drop-shadow(0 2px 2px rgba(0,0,0,.18));
-}
-
 @media (max-width: 900px) {
   .sw-method-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
