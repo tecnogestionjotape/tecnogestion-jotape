@@ -17,3 +17,10 @@
 - Conservadas las traducciones actuales de S.I.M.E., Si.R.A., TG Gestión Docente y Cartelería Digital para español, inglés y portugués.
 - Actualizadas las versiones de caché de CSS y JavaScript para que el navegador reciba los archivos vigentes.
 - Verificada la estructura: cuatro tarjetas, sin IDs duplicados y sin referencias de traducción a elementos inexistentes.
+
+## 2026-12-14 — Restauración de Control de Vencimientos
+
+- Restaurada la tarjeta `Control de Vencimientos` y su destino de demostración preexistente.
+- La tarjeta de `Control de Stock` continúa retirada; Cartelería Digital para Farmacias conserva su tarjeta independiente.
+- Reactivada la traducción de Control de Vencimientos en español, inglés y portugués.
+- Verificada la estructura HTML: ninguna tarjeta anidada y todos los identificadores usados por `setLanguage` existen en la página.
