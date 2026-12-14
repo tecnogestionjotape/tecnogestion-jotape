@@ -127,7 +127,7 @@ const translations = {
     appDesc5:
       "Registro de asistencia por curso e informes para la institución.",
     appBtn5: "Ver demo",
-    appName6: "TG Gestión Docente",
+    appName6: "Si.G.D.\nSistema de Gestión Docente",
     appBadge6: "Docentes e instituciones educativas",
     appDesc6: "Cursos, grupos, horarios, asistencia y calificaciones con datos de prueba.",
     appBtn6: "Ver DEMO",
@@ -254,7 +254,7 @@ const translations = {
     appDesc5:
       "Record class attendance and prepare clear institutional reports.",
     appBtn5: "View Demo",
-    appName6: "TG Gestión Docente",
+    appName6: "T.M.S.\nTeacher Management System",
     appBadge6: "Teachers and educational institutions",
     appDesc6: "Organize courses, groups, schedules, attendance and grades with demo data.",
     appBtn6: "View DEMO",
@@ -381,7 +381,7 @@ const translations = {
     appDesc5:
       "Registre presença por turma e gere relatórios para a instituição.",
     appBtn5: "Ver demonstração",
-    appName6: "TG Gestión Docente",
+    appName6: "S.G.D.\nSistema de Gestão Docente",
     appBadge6: "Docentes e instituições de ensino",
     appDesc6: "Organize cursos, grupos, horários, presença e notas com dados de demonstração.",
     appBtn6: "Ver DEMO",
