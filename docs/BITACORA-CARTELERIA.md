@@ -24,3 +24,8 @@
 - La tarjeta de `Control de Stock` continúa retirada; Cartelería Digital para Farmacias conserva su tarjeta independiente.
 - Reactivada la traducción de Control de Vencimientos en español, inglés y portugués.
 - Verificada la estructura HTML: ninguna tarjeta anidada y todos los identificadores usados por `setLanguage` existen en la página.
+
+## 2026-12-14 — Icono de Recuperación de Equipos
+
+- Reemplazado el icono de Linux por `fa-screwdriver-wrench`, más acorde con la recuperación y puesta a punto de equipos.
+- El diseño responsive quedó comprobado por el titular en celulares y tablets; no se modificaron sus estilos.
