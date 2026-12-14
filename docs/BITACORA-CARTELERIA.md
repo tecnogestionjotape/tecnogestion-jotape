@@ -55,3 +55,11 @@
 - Reservado un alto mínimo de dos líneas para las descripciones, de modo que los botones queden alineados sin recortar texto.
 - Actualizadas las descripciones en español, inglés y portugués; actualizadas las versiones de caché de CSS y JavaScript.
 - Se conserva la grilla responsive de tres columnas en escritorio, dos en tabletas y una en celulares.
+
+
+## 2026-12-14 — Nombre de la tarjeta de Gestión Docente
+
+- La tarjeta pasa a identificarse como **Si.G.D. — Sistema de Gestión Docente** en español.
+- Para inglés y portugués, el acrónimo y su expansión se adaptan al idioma: **T.M.S. — Teacher Management System** y **S.G.D. — Sistema de Gestão Docente**.
+- Se conserva el enlace a la DEMO, la descripción, el badge y el resto del contenido.
+- Actualizada la versión de caché del JavaScript.
