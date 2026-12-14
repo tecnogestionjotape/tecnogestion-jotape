@@ -29,3 +29,12 @@
 
 - Reemplazado el icono de Linux por `fa-screwdriver-wrench`, más acorde con la recuperación y puesta a punto de equipos.
 - El diseño responsive quedó comprobado por el titular en celulares y tablets; no se modificaron sus estilos.
+
+
+## 2026-12-14 — Restauración de demo de Órdenes de Trabajo
+
+- Restaurada como tarjeta independiente dentro de la grilla de desarrollos.
+- Reincorporados los accesos originales al Panel Taller y al Portal Cliente.
+- Añadida la traducción de título, categoría, descripción y botones al inglés y portugués.
+- Conservadas las tarjetas de S.I.M.E., Si.R.A., TG Gestión Docente, Control de Vencimientos y Cartelería Digital; Control de Stock sigue retirado.
+- Añadidos atributos de apertura segura a los dos enlaces externos y actualizado el parámetro de caché de JavaScript.
