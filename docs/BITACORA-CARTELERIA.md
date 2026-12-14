@@ -38,3 +38,12 @@
 - Añadida la traducción de título, categoría, descripción y botones al inglés y portugués.
 - Conservadas las tarjetas de S.I.M.E., Si.R.A., TG Gestión Docente, Control de Vencimientos y Cartelería Digital; Control de Stock sigue retirado.
 - Añadidos atributos de apertura segura a los dos enlaces externos y actualizado el parámetro de caché de JavaScript.
+
+
+## 2026-12-14 — Reorganización de la sección Software
+
+- La presentación de la sección ocupa ahora todo el ancho disponible.
+- Separadas las seis tarjetas en dos grupos: instituciones educativas (S.I.M.E., Si.R.A. y TG Gestión Docente) y empresas o comercios (Órdenes de Trabajo, Control de Vencimientos y Cartelería Digital).
+- Las tarjetas usan tres columnas en escritorio, dos en tabletas y una en celulares; se redujo ligeramente su relleno para dar espacio al conjunto.
+- Añadidos subtítulos traducidos al español, inglés y portugués; se conservaron las traducciones de cada tarjeta y todos sus enlaces.
+- No se alteraron aplicaciones, destinos ni contenido de las demostraciones.
