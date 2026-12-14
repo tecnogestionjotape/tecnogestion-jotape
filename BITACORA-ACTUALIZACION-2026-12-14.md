@@ -24,6 +24,7 @@
 - Se reemplazó la sección de software por la presentación de TecnoGestión JotaPe + UJ Automatizaciones con su método, criterio de uso de IA y accesos a WhatsApp y agenda. El nombre comercial se normalizó como «TecnoGestión JotaPe» en todas las páginas.
 - Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Se añadió un gorro navideño decorativo superpuesto a los logotipos del encabezado y el pie.
 - Se ajustó la posición, el tamaño y la inclinación hacia la derecha del gorro para que parezca apoyado sobre el extremo superior del logo sin cubrir el nombre; el mismo detalle se aplica al encabezado y al pie.
+- Se amplió el contenido de la sección de software y se rediseñó «Nuestro método» en tres tarjetas numeradas en paralelo para aprovechar el ancho disponible y mejorar la lectura.
 
 ## Pendientes que requieren datos o configuración externa
 
