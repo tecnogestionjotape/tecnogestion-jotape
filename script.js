@@ -507,6 +507,14 @@ function setLanguage(lang) {
   document.getElementById("sw-desc").innerHTML = translations[lang].swDesc;
   document.getElementById("sw-apps-title").textContent =
     translations[lang].swAppsTitle;
+  document.getElementById("app-name-2").textContent =
+    translations[lang].appName2;
+  document.getElementById("app-badge-2").textContent =
+    translations[lang].appBadge2;
+  document.getElementById("app-desc-2").textContent =
+    translations[lang].appDesc2;
+  document.getElementById("app-btn-2").textContent =
+    translations[lang].appBtn2;
   document.getElementById("app-name-3").textContent =
     translations[lang].appName3;
   document.getElementById("app-badge-3").textContent =
