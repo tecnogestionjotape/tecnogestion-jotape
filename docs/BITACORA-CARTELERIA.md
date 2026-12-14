@@ -9,3 +9,11 @@
 - La navegación del pie permanece en una sola línea; en pantallas angostas se puede desplazar horizontalmente.
 - Sin cambios al sistema productivo de Farmacia Marconetti.
 
+
+## 2026-12-14 — Corrección de tarjetas y traducciones
+
+- Corregida una apertura duplicada de `.app-card` en la tarjeta de Cartelería Digital, que provocaba un marco anidado y hacía parecer que había dos tarjetas superpuestas.
+- Quitadas de `setLanguage` las referencias a las tarjetas antiguas de órdenes de trabajo y vencimientos, ya retiradas del HTML. Esas referencias nulas interrumpían la traducción y dejaban el resto de la sección en español.
+- Conservadas las traducciones actuales de S.I.M.E., Si.R.A., TG Gestión Docente y Cartelería Digital para español, inglés y portugués.
+- Actualizadas las versiones de caché de CSS y JavaScript para que el navegador reciba los archivos vigentes.
+- Verificada la estructura: cuatro tarjetas, sin IDs duplicados y sin referencias de traducción a elementos inexistentes.
