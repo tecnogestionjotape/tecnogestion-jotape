@@ -2809,6 +2809,12 @@ footer,
 .software-left .sw-title { max-width: 1320px; }
 .software-left .sw-desc { max-width: none; width: 100%; }
 .software-left .sw-desc > p:first-child { max-width: 1480px; }
+.software-left .sw-desc > p.sw-intro {
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.8;
+  color: rgba(255,255,255,.94);
+}
 .software-left .sw-desc p { margin: 0 0 14px; }
 .software-left .sw-desc p:last-child { margin-bottom: 0; }
 
@@ -2851,11 +2857,16 @@ footer,
 .sw-method-list li strong { display: block; margin-bottom: 5px; color: #fff; font-size: 1.02rem; }
 .sw-ai-note {
   margin: 18px 0 0 !important;
-  max-width: 1480px;
+  width: 100%;
+  max-width: none;
   padding: 14px 16px;
   border-radius: 12px;
   background: rgba(0,163,255,.08);
   border: 1px solid rgba(0,163,255,.2);
+  color: #fff;
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.55;
 }
 .sw-contact { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 24px; }
 .sw-contact > strong { flex-basis: 100%; color: #fff; font-size: 1.06rem; }
@@ -2864,7 +2875,10 @@ footer,
   align-items: center;
   justify-content: center;
   gap: 9px;
-  min-height: 44px;
+  flex: 0 0 200px;
+  width: 200px;
+  min-height: 48px;
+  box-sizing: border-box;
   padding: 10px 17px;
   border: 1px solid rgba(255,255,255,.16);
   border-radius: 999px;
@@ -2874,7 +2888,8 @@ footer,
   transition: transform .2s ease, background .2s ease;
 }
 .sw-contact-link:hover { transform: translateY(-2px); }
-.sw-contact-link.whatsapp { background: #168b53; border-color: #168b53; }
+.sw-desc a.sw-contact-link { color: #fff; }
+.sw-contact-link.whatsapp { background: #0b7a45; border-color: #0b7a45; }
 .sw-contact-link.meeting { background: rgba(255,255,255,.06); }
 .sw-contact-link.meeting:hover { background: rgba(255,255,255,.12); }
 
@@ -2903,5 +2918,5 @@ footer,
   .sw-method-list { grid-template-columns: 1fr; }
   .sw-method-list li { min-height: 0; }
   .sw-contact { align-items: stretch; }
-  .sw-contact-link { width: 100%; }
+  .sw-contact-link { flex-basis: 100%; width: 100%; }
 }

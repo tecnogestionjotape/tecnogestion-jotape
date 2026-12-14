@@ -25,6 +25,7 @@
 - Se quitó el enlace a Instagram de UJ y se dejó «UJ Automatizaciones» como enlace a su sitio. Se añadió un gorro navideño decorativo superpuesto a los logotipos del encabezado y el pie.
 - Se ajustó la posición, el tamaño y la inclinación hacia la derecha del gorro para que parezca apoyado sobre el extremo superior del logo sin cubrir el nombre; el mismo detalle se aplica al encabezado y al pie.
 - Se amplió el contenido de la sección de software y se rediseñó «Nuestro método» en tres tarjetas numeradas en paralelo para aprovechar el ancho disponible y mejorar la lectura.
+- Se reforzó la presentación del equipo, se dio ancho completo y más peso visual al aviso sobre IA y se igualaron el tamaño y el contraste de los botones de WhatsApp y agenda.
 
 ## Pendientes que requieren datos o configuración externa
 
