@@ -94,8 +94,8 @@ const translations = {
     serviceDesc6:
       "Protocolos de emergencia para el salvamento y extracción de información valiosa desde discos rígidos, SSD's o memorias dañadas. Tu tranquilidad es prioridad.",
     swTagline: "TECNO GESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Software y automatización<br><span>en equipo para tu negocio</span>",
-    swDesc: `<p><strong>TecnoGestión JotaPe</strong> es la marca de Juan Pablo Magario, Técnico Electrónico y en Informática de Gestión. Juan también integra <strong>UJ Automatizaciones</strong> junto con Ulises: la U y la J de sus nombres forman UJ.</p><p>Desde TecnoGestión, Juan desarrolla software y sistemas a medida. En UJ, Juan y Ulises automatizan tareas e integran herramientas como WhatsApp y calendarios. Cuando un proyecto necesita ambas cosas, trabajan en conjunto: entienden el proceso, diseñan e implementan la solución y acompañan su puesta en marcha.</p>`,
+    swTitle: "Tecnología al servicio de las personas",
+    swDesc: `<p>Soy Juan Pablo, de <strong>TecnoGestión JotaPe</strong>, e integro <strong>UJ Automatizaciones</strong> junto con Ulises. Combinamos desarrollo de sistemas a medida, automatización e inteligencia artificial para atender necesidades concretas de empresas, comercios e instituciones.</p><p>Primero analizamos cómo trabaja cada equipo; después diseñamos e implementamos soluciones que se integran a sus procesos. Usamos IA cuando aporta una mejora real y acompañamos la puesta en marcha para que la tecnología resulte útil en el trabajo cotidiano.</p>`,
     swAppsTitle: "Algunos de nuestros desarrollos",
     swEducationTitle: "Software para instituciones educativas",
     swBusinessTitle: "Software para empresas o comercios",
@@ -220,8 +220,8 @@ const translations = {
     serviceDesc6:
       "Emergency procedures for recovering valuable information from hard drives, SSDs and damaged storage devices. Your peace of mind is our priority.",
     swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Software and automation<br><span>working as one team</span>",
-    swDesc: `<p><strong>TecnoGestión JotaPe</strong> is Juan Pablo Magario's technology brand. Juan is an Electronics Technician and IT Management Technician, and he is also part of <strong>UJ Automatizaciones</strong> with Ulises—the U and J come from their first names.</p><p>Through TecnoGestión, Juan develops custom software and management systems. At UJ, Juan and Ulises automate tasks and connect tools such as WhatsApp and calendars. When a project needs both, they map the workflow, build and connect what is needed, and support the rollout.</p>`,
+    swTitle: "Technology in service of people",
+    swDesc: `<p>I'm Juan Pablo, from <strong>TecnoGestión JotaPe</strong>, and I am part of <strong>UJ Automatizaciones</strong> alongside Ulises. We combine custom software development, automation and artificial intelligence to address real needs in businesses, shops and institutions.</p><p>We first learn how each team works, then design and implement solutions that fit its processes. We use AI where it adds real value and support implementation so the technology is useful in everyday work.</p>`,
     swAppsTitle: "Some of our developments",
     swEducationTitle: "Software for educational institutions",
     swBusinessTitle: "Software for businesses and shops",
@@ -346,8 +346,8 @@ const translations = {
     serviceDesc6:
       "Procedimentos de emergência para recuperar informações valiosas de HDs, SSDs e dispositivos danificados. Sua tranquilidade é nossa prioridade.",
     swTagline: "TECNOGESTIÓN JOTAPE + UJ AUTOMATIZACIONES",
-    swTitle: "Software e automação<br><span>em equipe para seu negócio</span>",
-    swDesc: `<p><strong>TecnoGestión JotaPe</strong> é a marca de tecnologia de Juan Pablo Magario, Técnico Eletrônico e em Informática de Gestão. Juan também faz parte da <strong>UJ Automatizaciones</strong> junto com Ulises: a U e a J vêm das iniciais dos nomes deles.</p><p>Na TecnoGestión, Juan desenvolve software e sistemas sob medida. Na UJ, Juan e Ulises automatizam tarefas e conectam ferramentas como WhatsApp e calendários. Quando um projeto precisa das duas coisas, eles trabalham juntos: entendem o processo, criam e implementam a solução e acompanham sua entrada em funcionamento.</p>`,
+    swTitle: "Tecnologia a serviço das pessoas",
+    swDesc: `<p>Sou Juan Pablo, da <strong>TecnoGestión JotaPe</strong>, e faço parte da <strong>UJ Automatizaciones</strong> junto com Ulises. Combinamos desenvolvimento de sistemas sob medida, automação e inteligência artificial para atender necessidades concretas de empresas, comércios e instituições.</p><p>Primeiro entendemos como cada equipe trabalha; depois projetamos e implementamos soluções integradas aos seus processos. Usamos IA quando ela traz uma melhoria real e acompanhamos a implementação para que a tecnologia seja útil no dia a dia.</p>`,
     swAppsTitle: "Alguns dos nossos desenvolvimentos",
     swEducationTitle: "Software para instituições de ensino",
     swBusinessTitle: "Software para empresas ou comércios",

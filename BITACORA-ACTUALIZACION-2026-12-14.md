@@ -20,6 +20,7 @@
 - Juan Pablo Magario también integra UJ Automatizaciones junto con Ulises; las iniciales U y J corresponden a sus nombres.
 - La sección de software explica qué aporta TecnoGestión JotaPe y qué tareas automatizan Juan y Ulises en UJ, y cómo trabajan juntos en proyectos que requieren ambas partes.
 - La explicación se actualizó en español, inglés y portugués. Se cambió la versión de los enlaces CSS y JavaScript para que los navegadores descarguen los archivos actualizados.
+- Se ajustó el texto con foco en tecnología al servicio de las personas, desarrollo de sistemas a medida, automatización e IA aplicada cuando aporta valor, evitando repetir la misma idea entre título y descripción.
 
 ## Pendientes que requieren datos o configuración externa
 
