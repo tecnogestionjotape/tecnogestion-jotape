@@ -1,0 +1,27 @@
+# Bitácora — renovación comercial del sitio
+
+**Fecha:** 14 de diciembre de 2026  
+**Repositorio:** `tecnogestionjotape/tecnogestion-jotape`  
+**Motivo:** mejorar la claridad del sitio y facilitar consultas de potenciales clientes.
+
+## Cambios realizados
+
+- Se orientó el encabezado a soporte técnico y software en Rafaela, con WhatsApp como acción principal y accesos secundarios separados para soporte y software.
+- Se agregaron recorridos distintos para particulares/comercios e instituciones/empresas, y una franja de beneficios expresados en lenguaje cotidiano.
+- Se revisó la voz en español para usar voseo de forma consistente y se adaptaron los textos añadidos en inglés y portugués.
+- Se reescribieron servicios para aclarar soporte, software a medida, automatización de equipos, recuperación de datos y la opción Linux.
+- Se incorporó una explicación accesible de Linux y una página específica para consultas sobre equipos lentos en Rafaela.
+- Se sumaron casos autorizados: Boulevard Pádel (sitio, reservas y torneos), Farmacia Marconetti · Vila (control de vencimientos) y Farmacia Marconetti · Bella Italia (cartelería digital).
+- Se crearon demos independientes de seguimiento de reparaciones y Control de Vencimientos con información ficticia. No consultan ni modifican las bases reales.
+- Se incorporaron preguntas frecuentes, una página de privacidad, metadatos sociales con imagen 1200×630 y un sitemap actualizado.
+
+## Pendientes que requieren datos o configuración externa
+
+- Para publicar un mapa, domicilio u horarios hace falta confirmar la dirección/zona exacta y el horario real. El sitio informa Rafaela y zona, sin inventar una sede.
+- El correo sigue siendo `tecnogestionjotape@gmail.com`. Para usar `contacto@tecnogestionjotape.com.ar` hay que contratar o elegir un proveedor, crear el buzón y configurar MX y autenticación de correo (SPF, DKIM y DMARC) en el DNS autoritativo. No se muestra la nueva dirección antes de tener un buzón activo.
+- El portal real de órdenes de trabajo continúa usando su URL actual; la demo pública es una muestra separada.
+
+## Revisión técnica previa a publicación
+
+- Se comprobó la sintaxis de los tres archivos JavaScript modificados y la unicidad de identificadores HTML en las páginas nuevas y principales.
+- La imagen para compartir se generó en formato JPEG de 1200×630.

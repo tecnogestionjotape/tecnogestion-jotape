@@ -2678,3 +2678,118 @@ footer,
   .footer-links a, .footer-links .footer-about-button { font-size: .72rem; }
   .ip-dialog-content { padding: 28px 22px; }
 }
+
+/* Renovación comercial: dos recorridos claros, lenguaje cotidiano y casos. */
+.hero-content { max-width: 760px; }
+.hero h1 { max-width: 720px; }
+.hero-description, .description { max-width: 680px; }
+.hero-btns { align-items: center; gap: 14px; }
+.hero-btns .hero-primary {
+  color: #071326;
+  background: #25d366;
+  border-color: #25d366;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, .2);
+  font-weight: 800;
+}
+.hero-btns .hero-primary:hover { color: #071326; background: #5be58d; border-color: #5be58d; }
+.hero-btns .hero-quiet {
+  padding: 12px 4px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: rgba(255,255,255,.76);
+  font-size: .9rem;
+}
+.hero-btns .hero-quiet:hover { color: var(--blue-cyan); background: transparent; }
+.features-bar {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 22px 32px;
+  gap: 18px;
+}
+.features-bar .feature-item { min-width: 0; }
+.features-bar .feature-item:not(:last-child) { padding-right: 14px; }
+.features-bar .label { width: auto; height: auto; }
+.features-bar .title { color: #fff; }
+.pathways-section, .case-studies { padding: 72px clamp(20px, 6vw, 88px); }
+.pathways-section { background: linear-gradient(180deg, rgba(4,13,27,.92), rgba(4,13,27,.74)); }
+.pathways-heading, .case-studies-heading { max-width: 760px; margin: 0 auto 32px; text-align: center; }
+.section-kicker { color: var(--orange); font-size: .78rem; font-weight: 800; letter-spacing: .14em; margin-bottom: 10px; }
+.pathways-heading h2, .case-studies-heading h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); line-height: 1.15; margin-bottom: 12px; }
+.case-studies-heading > p:last-child { color: rgba(255,255,255,.76); line-height: 1.7; }
+.pathways-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; max-width: 1120px; margin: auto; }
+.pathway-card { position: relative; overflow: hidden; padding: 30px; border-radius: 22px; border: 1px solid rgba(255,255,255,.12); background: linear-gradient(135deg, rgba(11,34,61,.94), rgba(6,18,36,.86)); box-shadow: 0 18px 44px rgba(0,0,0,.22); }
+.pathway-card::after { content: ""; position: absolute; width: 190px; height: 190px; right: -84px; top: -96px; border-radius: 50%; background: rgba(0,163,255,.12); filter: blur(6px); }
+.pathway-software::after { background: rgba(255,92,0,.14); }
+.pathway-icon { display: grid; place-items: center; width: 48px; height: 48px; color: var(--blue-cyan); background: rgba(0,163,255,.12); border-radius: 15px; font-size: 1.3rem; margin-bottom: 20px; }
+.pathway-software .pathway-icon { color: var(--orange); background: rgba(255,92,0,.12); }
+.pathway-audience { color: #a8dfff; text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; font-weight: 800; margin-bottom: 8px; }
+.pathway-card h3 { max-width: 520px; font-size: clamp(1.25rem, 2.2vw, 1.7rem); margin-bottom: 10px; line-height: 1.25; }
+.pathway-card > p:not(.pathway-audience) { min-height: 3.4em; color: rgba(255,255,255,.78); line-height: 1.65; }
+.pathway-link, .case-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; color: #8bd7ff; font-weight: 800; text-decoration: none; }
+.pathway-link:hover, .case-link:hover { color: #fff; }
+.pathway-software .pathway-link { color: #ffb17f; }
+.benefit-ribbon { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; padding: 23px clamp(20px, 6vw, 88px); background: rgba(0,163,255,.06); border-block: 1px solid rgba(255,255,255,.08); }
+.benefit-ribbon span { display: flex; align-items: center; justify-content: center; gap: 11px; text-align: center; color: rgba(255,255,255,.86); font-size: .9rem; }
+.benefit-ribbon i { color: var(--blue-cyan); }
+.ot-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn-demo { display: inline-flex; gap: 10px; align-items: center; color: #b8e7ff; border: 1px solid rgba(0,163,255,.38); padding: 13px 18px; border-radius: 12px; text-decoration: none; font-weight: 700; background: rgba(0,163,255,.08); }
+.btn-demo:hover { background: rgba(0,163,255,.16); }
+.linux-explainer { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 24px; margin: 36px 0 0; padding: 28px; border: 1px solid rgba(0,163,255,.24); border-radius: 20px; background: linear-gradient(110deg, rgba(0,163,255,.12), rgba(6,18,36,.7) 55%, rgba(255,92,0,.07)); }
+.linux-explainer-mark { display: grid; place-items: center; width: 64px; height: 64px; font-size: 2.2rem; color: #fff; background: rgba(0,163,255,.22); border-radius: 18px; }
+.linux-explainer h3 { margin-bottom: 8px; font-size: clamp(1.2rem, 2vw, 1.6rem); }
+.linux-explainer p:not(.section-kicker) { color: rgba(255,255,255,.78); line-height: 1.7; }
+.linux-cta { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; padding: 13px 17px; border: 1px solid rgba(255,255,255,.16); border-radius: 12px; color: #fff; text-decoration: none; font-weight: 800; background: rgba(255,255,255,.06); }
+.linux-cta:hover { border-color: var(--blue-cyan); background: rgba(0,163,255,.14); }
+.case-studies { background: linear-gradient(180deg, rgba(4,13,27,.72), rgba(4,13,27,.94)); }
+.cases-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; max-width: 1220px; margin: auto; }
+.case-card { overflow: hidden; border: 1px solid rgba(255,255,255,.11); border-radius: 20px; background: rgba(7,20,39,.88); box-shadow: 0 18px 42px rgba(0,0,0,.24); }
+.case-visual { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 13px; min-height: 170px; color: #fff; letter-spacing: .12em; font-size: .76rem; font-weight: 800; background: radial-gradient(circle at 75% 25%, rgba(0,163,255,.34), transparent 35%), linear-gradient(135deg,#102841,#071326); }
+.case-visual i { font-size: 2.6rem; color: #76d1ff; }
+.case-visual-pharmacy { background: radial-gradient(circle at 75% 25%, rgba(50,196,108,.28), transparent 35%), linear-gradient(135deg,#12372b,#071b19); }
+.case-visual-pharmacy i { color: #69e3a0; }
+.case-visual-screen { background: radial-gradient(circle at 75% 25%, rgba(255,92,0,.32), transparent 35%), linear-gradient(135deg,#472410,#17101a); }
+.case-visual-screen i { color: #ff9d61; }
+.case-content { padding: 23px; }
+.case-label { color: #9ddfff; font-size: .68rem; letter-spacing: .12em; font-weight: 800; margin-bottom: 8px; }
+.case-content h3 { font-size: 1.28rem; line-height: 1.25; margin-bottom: 10px; }
+.case-content > p:not(.case-label) { color: rgba(255,255,255,.76); line-height: 1.65; font-size: .92rem; }
+.case-link { margin-top: 17px; font-size: .88rem; }
+.footer-links a#footer-link-privacy { color: rgba(255,255,255,.65); }
+.faq-section { padding: 72px clamp(20px, 6vw, 88px); background: rgba(3,10,21,.86); }
+.faq-heading { max-width: 760px; margin: 0 auto 28px; text-align: center; }
+.faq-heading h2 { font-size: clamp(1.9rem,3.5vw,2.8rem); }
+.faq-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; max-width: 1050px; margin: auto; }
+.faq-item { align-self: start; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.035); border-radius: 14px; padding: 18px 20px; }
+.faq-item summary { cursor: pointer; font-weight: 800; line-height: 1.45; }
+.faq-item summary::marker { color: var(--orange); }
+.faq-item p { padding-top: 12px; color: rgba(255,255,255,.76); line-height: 1.65; }
+@media (max-width: 900px) {
+  .cases-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .features-bar { left: 28px; right: 28px; }
+  .linux-explainer { grid-template-columns: auto minmax(0,1fr); }
+  .linux-cta { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 600px) {
+  .hero-btns { align-items: stretch; }
+  .hero-btns .hero-quiet { justify-content: center; padding: 10px 0; }
+  .features-bar { grid-template-columns: 1fr; position: relative; left: auto; right: auto; bottom: auto; margin: 28px 0 0; padding: 20px; gap: 14px; }
+  .features-bar .feature-item:not(:last-child) { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.08); padding: 0 0 13px; }
+  .pathways-section, .case-studies { padding: 52px 20px; }
+  .pathways-grid, .cases-grid { grid-template-columns: 1fr; }
+  .faq-section { padding: 52px 20px; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .pathway-card { padding: 24px; }
+  .pathway-card > p:not(.pathway-audience) { min-height: 0; }
+  .benefit-ribbon { grid-template-columns: 1fr; gap: 13px; padding: 20px; }
+  .benefit-ribbon span { justify-content: flex-start; text-align: left; }
+  .ot-actions { flex-direction: column; align-items: stretch; }
+  .ot-actions a { justify-content: center; }
+  .linux-explainer { grid-template-columns: 1fr; gap: 15px; padding: 22px; }
+  .linux-explainer-mark { width: 54px; height: 54px; }
+  .linux-cta { grid-column: auto; justify-self: stretch; justify-content: center; }
+  .case-visual { min-height: 145px; }
+}
+.linux-more { display:inline-flex; align-items:center; gap:8px; color:#a8dfff; font-weight:700; font-size:.9rem; text-decoration:none; padding:8px 4px; }
+.linux-more:hover { color:#fff; }
+@media (max-width: 900px) { .linux-more { grid-column:2; justify-self:start; } }
+@media (max-width: 600px) { .linux-more { grid-column:auto; justify-self:stretch; justify-content:center; } }

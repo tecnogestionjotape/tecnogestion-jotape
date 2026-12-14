@@ -432,7 +432,194 @@ const translations = {
     footerSlogan: "Mais de 20 anos transformando tecnologia em soluções.",
   },
 };
+
+// Copy actualizado con foco en claridad, atención local y casos reales.
+Object.assign(translations.es, {
+  heroTagline: "SOPORTE TÉCNICO · SOFTWARE · AUTOMATIZACIÓN EN RAFAELA",
+  heroTitle: "Tecnología para <span>resolver problemas reales</span>",
+  heroDescription: "Reparación y puesta a punto de computadoras para hogares y comercios. Software y automatización para que tu organización trabaje mejor.",
+  btnMeeting: "Contame qué necesitás",
+  btnRepair: "Ya dejé mi equipo: ver estado",
+  btnServices: "Elegir qué necesito",
+  otNote: "El acceso real usa el DNI o CUIT informado al registrar la reparación. Para probar el recorrido, usá la demo con datos ficticios.",
+  serviceTitle1: "Reparación y soporte para tu computadora",
+  serviceDesc1: "Diagnóstico, reparación y mantenimiento de PC y notebooks. Te explico qué encontré y cuáles son las opciones antes de avanzar.",
+  serviceTitle2: "Software a medida para tu trabajo",
+  serviceDesc2: "Sistemas y automatizaciones para organizar información, reducir tareas repetidas y seguir mejor el trabajo de tu equipo.",
+  serviceTitle3: "Redes y conectividad",
+  serviceDesc3: "Instalación y puesta a punto de redes para hogares y comercios, con ayuda para resolver problemas de conexión y cobertura.",
+  serviceTitle4: "Dale otra oportunidad a tu PC con Linux",
+  serviceDesc4: "Si tu computadora está lenta, revisamos si Linux puede ser una buena alternativa. Es un sistema gratuito para navegar, estudiar y trabajar; antes comprobamos tus programas y te explicamos las diferencias con Windows.",
+  serviceTitle5: "Automatización y control de equipos",
+  serviceDesc5: "Diseño y ajuste de soluciones electrónicas y automatismos para tareas concretas. Del problema al prototipo, con una explicación clara de lo que hace cada parte.",
+  serviceTitle6: "Recuperación de datos",
+  serviceDesc6: "Evaluamos discos y dispositivos con fallas para determinar si es posible recuperar archivos. Revisamos cada caso antes de prometer un resultado.",
+  swDesc: 'TecnoGestión JotaPe trabaja en colaboración con <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> en proyectos de software y automatización. Adaptamos cada solución al proceso real: menos carga repetida, mejor seguimiento y más claridad para decidir.',
+  appName2: "Control de Vencimientos",
+  appBadge2: "Farmacia Marconetti · Vila",
+  appDesc2: "Un registro consultable para cargar, buscar y revisar las fechas de vencimiento de los medicamentos.",
+  appBtn2: "Probar demo",
+  appName3: "Cartelería digital para farmacias",
+  appDesc3: "Promociones programadas en pantalla y administración desde celular o computadora.",
+  feature2: "Atención en Rafaela y zona",
+  feature2Title: "Rafaela y zona",
+  feature3Title: "Trato directo",
+  feature3: "Hablás con quien resuelve",
+  aboutTitle: "Tecnología útil, con atención directa",
+  aboutText1: "Soy Juan Pablo, Técnico Electrónico, Técnico en Informática de Gestión y docente. Hace más de 20 años trabajo con tecnología: desde reparar una computadora hasta crear sistemas que simplifican tareas en comercios e instituciones.",
+  aboutText2: "Mi forma de trabajar es directa: primero escucho qué problema hay, después explico las opciones y recién entonces definimos una solución. Me interesa que la tecnología sea útil y que quien la usa entienda cómo le ayuda.",
+  aboutText3: "Hoy esa mirada se refleja en proyectos concretos: turnos y torneos para Boulevard Pádel, control de vencimientos para una farmacia y cartelería digital para otra. También sigo dando clases y aprendiendo para resolver nuevos desafíos.",
+  aboutBadge1: "⚡ +20 años de experiencia",
+  contactTitle: "¿Qué te gustaría resolver?",
+  contactDescription: "Contame qué necesita tu computadora, comercio o institución. Te respondo personalmente y vemos juntos cuál es el próximo paso.",
+  footerDescription: "Soporte técnico en Rafaela y soluciones de software para negocios e instituciones.",
+  footerLinkPrivacy: "Privacidad",
+  footerSlogan: "Atención directa en Rafaela · Soluciones para problemas reales",
+});
+Object.assign(translations.en, {
+  heroTagline: "IT SUPPORT · SOFTWARE · AUTOMATION IN RAFAELA, ARGENTINA",
+  heroTitle: "Technology that <span>solves real problems</span>",
+  heroDescription: "Computer repair and tune-ups for homes and shops. Custom software and automation to help organizations work better.",
+  btnMeeting: "Tell me what you need",
+  btnRepair: "I left my device: check status",
+  btnServices: "Choose what you need",
+  otNote: "The live portal uses the ID provided when the repair was registered. Try the demo with fictional data to preview the process.",
+  serviceTitle1: "Computer repair and IT support",
+  serviceDesc1: "Diagnosis, repair and maintenance for PCs and laptops. I explain what I find and the available options before moving ahead.",
+  serviceTitle2: "Custom software for your work",
+  serviceDesc2: "Systems and automations to organize information, reduce repetitive tasks and keep track of your team's work.",
+  serviceTitle3: "Networks and connectivity",
+  serviceDesc3: "Network setup and maintenance for homes and shops, with help to solve connection and coverage issues.",
+  serviceTitle4: "Give your slow PC another chance with Linux",
+  serviceDesc4: "If your computer is slow, we can check whether Linux is a good fit. It is a free operating system for browsing, studying and everyday work. We first check your apps and explain how it differs from Windows.",
+  serviceTitle5: "Equipment automation and control",
+  serviceDesc5: "Design and tuning of electronic solutions and automation for specific tasks, from the problem to a working prototype.",
+  serviceTitle6: "Data recovery assessment",
+  serviceDesc6: "We assess faulty drives and devices to determine whether files can be recovered. Each case is reviewed before promising an outcome.",
+  swDesc: 'TecnoGestión JotaPe collaborates with <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> on software and automation projects. We shape each solution around real workflows: less repetitive work, better tracking and clearer decisions.',
+  appBadge2: "Farmacia Marconetti · Vila",
+  appDesc2: "A searchable register to enter, find and review medicine expiration dates.",
+  appBtn2: "Try demo",
+  appDesc3: "Schedule promotions on a screen and manage them from a phone or computer.",
+  feature2: "Rafaela and nearby areas",
+  feature2Title: "Rafaela and nearby areas",
+  feature3Title: "Direct support",
+  feature3: "Talk to the person solving it",
+  aboutTitle: "Useful technology, with direct support",
+  aboutText1: "I am Juan Pablo, an Electronics Technician, IT Management Technician and teacher. For more than 20 years, I have worked with technology, from computer repair to systems that simplify daily tasks for businesses and institutions.",
+  aboutText2: "My approach is direct: I first listen to the problem, explain the options, and then we decide on a solution. Technology should be useful, and the people using it should understand how it helps them.",
+  aboutText3: "That approach is reflected in real projects: online booking and tournaments for Boulevard Pádel, expiration tracking for one pharmacy, and digital signage for another. I also teach and keep learning to take on new challenges.",
+  aboutBadge1: "⚡ 20+ years of experience",
+  contactTitle: "What would you like to solve?",
+  contactDescription: "Tell me what your computer, business or institution needs. I will reply personally and we can decide on the next step together.",
+  footerDescription: "IT support in Rafaela and software solutions for businesses and institutions.",
+  footerLinkPrivacy: "Privacy",
+  footerSlogan: "Direct support in Rafaela · Solutions for real problems",
+});
+Object.assign(translations.pt, {
+  heroTagline: "SUPORTE TÉCNICO · SOFTWARE · AUTOMAÇÃO EM RAFAELA, ARGENTINA",
+  heroTitle: "Tecnologia para <span>resolver problemas reais</span>",
+  heroDescription: "Reparação e manutenção de computadores para casas e comércios. Software e automação para ajudar sua organização a trabalhar melhor.",
+  btnMeeting: "Conte o que você precisa",
+  btnRepair: "Deixei meu equipamento: consultar",
+  btnServices: "Escolher o que preciso",
+  otNote: "O portal real usa o documento informado ao registrar o reparo. Para conhecer o processo, use a demonstração com dados fictícios.",
+  serviceTitle1: "Reparação e suporte para seu computador",
+  serviceDesc1: "Diagnóstico, reparação e manutenção de PCs e notebooks. Explico o problema e as opções antes de avançar.",
+  serviceTitle2: "Software sob medida para seu trabalho",
+  serviceDesc2: "Sistemas e automações para organizar informações, reduzir tarefas repetitivas e acompanhar melhor o trabalho da equipe.",
+  serviceTitle3: "Redes e conectividade",
+  serviceDesc3: "Instalação e manutenção de redes para casas e comércios, com ajuda para resolver falhas de conexão e cobertura.",
+  serviceTitle4: "Dê outra chance ao seu PC com Linux",
+  serviceDesc4: "Se o computador está lento, verificamos se o Linux pode ser uma boa alternativa. É um sistema gratuito para navegar, estudar e trabalhar; antes conferimos seus programas e explicamos as diferenças em relação ao Windows.",
+  serviceTitle5: "Automação e controle de equipamentos",
+  serviceDesc5: "Projeto e ajuste de soluções eletrônicas e automatismos para tarefas específicas, do problema ao protótipo.",
+  serviceTitle6: "Avaliação para recuperação de dados",
+  serviceDesc6: "Avaliamos discos e dispositivos com falhas para determinar se é possível recuperar arquivos. Cada caso é analisado antes de prometer um resultado.",
+  swDesc: 'TecnoGestión JotaPe trabalha em colaboração com <a href="https://ujautomatizaciones.com.ar" target="_blank" rel="noopener noreferrer">UJ Automatizaciones</a> em projetos de software e automação. Adaptamos cada solução ao processo real: menos tarefas repetidas, melhor acompanhamento e mais clareza para decidir.',
+  appBadge2: "Farmacia Marconetti · Vila",
+  appDesc2: "Um registro pesquisável para cadastrar, localizar e consultar as datas de validade dos medicamentos.",
+  appBtn2: "Testar demonstração",
+  appDesc3: "Promoções programadas na tela, com administração pelo celular ou computador.",
+  feature2: "Rafaela e região",
+  feature2Title: "Rafaela e região",
+  feature3Title: "Atendimento direto",
+  feature3: "Você fala com quem resolve",
+  aboutTitle: "Tecnologia útil, com atendimento direto",
+  aboutText1: "Sou Juan Pablo, Técnico em Eletrônica, Técnico em Informática de Gestão e professor. Há mais de 20 anos trabalho com tecnologia: da reparação de computadores a sistemas que simplificam tarefas em comércios e instituições.",
+  aboutText2: "Meu jeito de trabalhar é direto: primeiro escuto o problema, depois explico as opções e então definimos uma solução. A tecnologia deve ser útil e quem a usa precisa entender como ela ajuda.",
+  aboutText3: "Essa forma de trabalhar aparece em projetos reais: reservas e torneios para Boulevard Pádel, controle de vencimentos para uma farmácia e carteleria digital para outra. Também dou aulas e sigo aprendendo para resolver novos desafios.",
+  aboutBadge1: "⚡ Mais de 20 anos de experiência",
+  contactTitle: "O que você gostaria de resolver?",
+  contactDescription: "Conte o que seu computador, comércio ou instituição precisa. Responderei pessoalmente e veremos juntos o próximo passo.",
+  footerDescription: "Suporte técnico em Rafaela e soluções de software para empresas e instituições.",
+  footerLinkPrivacy: "Privacidade",
+  footerSlogan: "Atendimento direto em Rafaela · Soluções para problemas reais",
+});
+
+const addedCopy = {
+  es: {
+    pathwaysKicker:"DOS FORMAS DE AYUDARTE", pathwaysTitle:"¿Qué necesitás resolver?",
+    pathSupportAudience:"Para tu casa o comercio", pathSupportTitle:"Tu computadora necesita una puesta a punto", pathSupportText:"Reparación, mantenimiento y una explicación clara de qué le pasa y qué conviene hacer.", pathSupportLink:"Conocer soporte técnico",
+    pathSoftwareAudience:"Para tu negocio o institución", pathSoftwareTitle:"Hay tareas que podrían llevarte menos tiempo", pathSoftwareText:"Software y automatizaciones pensados alrededor de tu forma de trabajar.", pathSoftwareLink:"Ver soluciones y casos",
+    benefit1:"Te explico en lenguaje claro", benefit2:"Evaluamos antes de cambiar o comprar", benefit3:"Soluciones con acompañamiento",
+    linuxKicker:"¿NUNCA USASTE LINUX?", linuxTitle:"No hace falta saber de tecnología para empezar", linuxText:"Linux es otro sistema operativo, como Windows: permite usar la computadora para tareas habituales con programas gratuitos. No todos los programas de Windows funcionan igual; por eso primero revisamos qué usás y si tu equipo es compatible.", linuxCta:"Consultar por mi PC", linuxMore:"Cómo funciona",
+    otDemoButton:"Probar demo con datos ficticios", casesKicker:"PROYECTOS EN FUNCIONAMIENTO", casesTitle:"Tecnología aplicada a negocios reales", casesIntro:"Cada solución parte de una necesidad concreta. Estos proyectos muestran cómo la tecnología puede ordenar el trabajo cotidiano.",
+    caseLabel1:"PÁDEL · RAFAELA", caseTitle1:"Boulevard Pádel", caseDesc1:"Un solo sitio reúne la información del club, las reservas de cancha online y la gestión pública de torneos.", caseLink1:"Conocer el sitio",
+    caseLabel2:"FARMACIA · VILA", caseTitle2:"Farmacia Marconetti · Vila", caseDesc2:"Un registro consultable para cargar, buscar y revisar las fechas de vencimiento de los medicamentos.", caseLink2:"Probar demo con datos ficticios",
+    caseLabel3:"CARTELERÍA DIGITAL · BELLA ITALIA", caseTitle3:"Promociones visibles en el local", caseDesc3:"Farmacia Marconetti difunde sus productos en pantalla con promociones programadas y administración desde celular o computadora.", caseLink3:"Ver demo de cartelería",
+    faqKicker:"ANTES DE EMPEZAR", faqTitle:"Preguntas frecuentes", faqQ1:"¿Cómo empezamos?", faqA1:"Me escribís por WhatsApp y me contás qué necesitás. Revisamos el problema, coordinamos el próximo paso y te explico las opciones.", faqQ2:"¿Me avisás el presupuesto antes de avanzar?", faqA2:"Sí. Primero revisamos el caso y conversamos el diagnóstico y el presupuesto antes de realizar el trabajo.", faqQ3:"¿Linux es adecuado para cualquier computadora?", faqA3:"No siempre. Revisamos el equipo y los programas que usás; después te digo si Linux es una alternativa conveniente y qué cambios implica.", faqQ4:"¿Las demos tienen datos reales?", faqA4:"No. Las demostraciones usan información ficticia y no están conectadas a datos de clientes ni a las bases de los sistemas reales.",
+  },
+  en: {
+    pathwaysKicker:"TWO WAYS WE CAN HELP", pathwaysTitle:"What would you like to solve?",
+    pathSupportAudience:"For your home or shop", pathSupportTitle:"Your computer needs a tune-up", pathSupportText:"Repair, maintenance and a clear explanation of the problem and your options.", pathSupportLink:"Explore IT support",
+    pathSoftwareAudience:"For your business or institution", pathSoftwareTitle:"Some tasks could take less time", pathSoftwareText:"Software and automations shaped around the way you work.", pathSoftwareLink:"Explore solutions and projects",
+    benefit1:"Clear, plain-language advice", benefit2:"We assess before replacing or buying", benefit3:"Support throughout the process",
+    linuxKicker:"NEW TO LINUX?", linuxTitle:"You don't need to be a tech expert to start", linuxText:"Linux is another operating system, like Windows. It runs everyday tasks with free software. Some Windows apps work differently or are unavailable, so we first check what you use and whether your computer is compatible.", linuxCta:"Ask about my PC", linuxMore:"How it works",
+    otDemoButton:"Try the demo with fictional data", casesKicker:"PROJECTS IN USE", casesTitle:"Technology at work in real businesses", casesIntro:"Every solution starts with a specific need. These projects show how technology can make everyday work easier to manage.",
+    caseLabel1:"PADEL · RAFAELA", caseTitle1:"Boulevard Pádel", caseDesc1:"One website brings together club information, online court bookings and public tournament management.", caseLink1:"Visit the website",
+    caseLabel2:"PHARMACY · VILA", caseTitle2:"Farmacia Marconetti · Vila", caseDesc2:"A searchable register to enter, find and review medicine expiration dates.", caseLink2:"Try demo with fictional data",
+    caseLabel3:"DIGITAL SIGNAGE · BELLA ITALIA", caseTitle3:"Promotions on the shop screen", caseDesc3:"Farmacia Marconetti displays products and scheduled promotions, managed from a phone or computer.", caseLink3:"View signage demo",
+    faqKicker:"BEFORE WE START", faqTitle:"Frequently asked questions", faqQ1:"How do we get started?", faqA1:"Send me a WhatsApp message and tell me what you need. We review the issue, agree on the next step and go through your options.", faqQ2:"Will you share the quote before starting?", faqA2:"Yes. We review the case and discuss the diagnosis and quote before doing the work.", faqQ3:"Is Linux right for every computer?", faqA3:"Not always. We check your computer and the apps you use, then explain whether Linux is a good option and what would change.", faqQ4:"Do the demos use real data?", faqA4:"No. They use fictional information and are not connected to customer data or the databases of live systems.",
+  },
+  pt: {
+    pathwaysKicker:"DUAS FORMAS DE AJUDAR", pathwaysTitle:"O que você precisa resolver?",
+    pathSupportAudience:"Para sua casa ou comércio", pathSupportTitle:"Seu computador precisa de manutenção", pathSupportText:"Reparação, manutenção e uma explicação clara do problema e das opções.", pathSupportLink:"Conhecer o suporte técnico",
+    pathSoftwareAudience:"Para sua empresa ou instituição", pathSoftwareTitle:"Algumas tarefas podem levar menos tempo", pathSoftwareText:"Software e automações pensados para o seu jeito de trabalhar.", pathSoftwareLink:"Ver soluções e projetos",
+    benefit1:"Explicação em linguagem clara", benefit2:"Avaliamos antes de trocar ou comprar", benefit3:"Acompanhamento durante o processo",
+    linuxKicker:"NUNCA USOU LINUX?", linuxTitle:"Você não precisa entender de tecnologia para começar", linuxText:"Linux é outro sistema operacional, como o Windows. Ele permite realizar tarefas do dia a dia com programas gratuitos. Alguns programas do Windows funcionam de outra forma ou não estão disponíveis; primeiro verificamos o que você usa e a compatibilidade do computador.", linuxCta:"Consultar sobre meu PC", linuxMore:"Como funciona",
+    otDemoButton:"Testar demo com dados fictícios", casesKicker:"PROJETOS EM FUNCIONAMENTO", casesTitle:"Tecnologia aplicada a negócios reais", casesIntro:"Cada solução começa com uma necessidade concreta. Estes projetos mostram como a tecnologia pode organizar o trabalho cotidiano.",
+    caseLabel1:"PÁDEL · RAFAELA", caseTitle1:"Boulevard Pádel", caseDesc1:"Um único site reúne informações do clube, reservas online de quadra e gestão pública de torneios.", caseLink1:"Conhecer o site",
+    caseLabel2:"FARMÁCIA · VILA", caseTitle2:"Farmacia Marconetti · Vila", caseDesc2:"Um registro consultável para cadastrar, localizar e consultar as datas de validade dos medicamentos.", caseLink2:"Testar demo com dados fictícios",
+    caseLabel3:"CARTELARIA DIGITAL · BELLA ITALIA", caseTitle3:"Promoções visíveis na farmácia", caseDesc3:"A Farmacia Marconetti divulga produtos em tela com promoções programadas e administração pelo celular ou computador.", caseLink3:"Ver demo da carteleria",
+    faqKicker:"ANTES DE COMEÇAR", faqTitle:"Perguntas frequentes", faqQ1:"Como começamos?", faqA1:"Envie uma mensagem pelo WhatsApp e conte do que precisa. Avaliamos o problema, combinamos o próximo passo e explico as opções.", faqQ2:"Você informa o orçamento antes de começar?", faqA2:"Sim. Primeiro avaliamos o caso e conversamos sobre o diagnóstico e o orçamento antes de realizar o serviço.", faqQ3:"Linux é adequado para qualquer computador?", faqA3:"Nem sempre. Verificamos o equipamento e os programas que você usa; depois explico se o Linux é uma boa alternativa e o que mudaria.", faqQ4:"As demonstrações usam dados reais?", faqA4:"Não. Elas usam informações fictícias e não estão conectadas a dados de clientes nem às bases dos sistemas reais.",
+  }
+};
+
+function applyAddedCopy(lang) {
+  const ids = {
+    "pathways-kicker":"pathwaysKicker", "pathways-title":"pathwaysTitle",
+    "path-support-audience":"pathSupportAudience", "path-support-title":"pathSupportTitle", "path-support-text":"pathSupportText", "path-support-link":"pathSupportLink",
+    "path-software-audience":"pathSoftwareAudience", "path-software-title":"pathSoftwareTitle", "path-software-text":"pathSoftwareText", "path-software-link":"pathSoftwareLink",
+    "benefit-1":"benefit1", "benefit-2":"benefit2", "benefit-3":"benefit3",
+    "linux-kicker":"linuxKicker", "linux-title":"linuxTitle", "linux-text":"linuxText", "linux-cta":"linuxCta", "linux-more":"linuxMore",
+    "ot-demo-button":"otDemoButton", "cases-kicker":"casesKicker", "cases-title":"casesTitle", "cases-intro":"casesIntro",
+    "case-label-1":"caseLabel1", "case-title-1":"caseTitle1", "case-desc-1":"caseDesc1", "case-link-1":"caseLink1",
+    "case-label-2":"caseLabel2", "case-title-2":"caseTitle2", "case-desc-2":"caseDesc2", "case-link-2":"caseLink2",
+    "case-label-3":"caseLabel3", "case-title-3":"caseTitle3", "case-desc-3":"caseDesc3", "case-link-3":"caseLink3",
+    "faq-kicker":"faqKicker", "faq-title":"faqTitle", "faq-q1":"faqQ1", "faq-a1":"faqA1", "faq-q2":"faqQ2", "faq-a2":"faqA2", "faq-q3":"faqQ3", "faq-a3":"faqA3", "faq-q4":"faqQ4", "faq-a4":"faqA4",
+    "footer-link-privacy":"footerLinkPrivacy"
+  };
+  Object.entries(ids).forEach(([id, key]) => {
+    const target = document.getElementById(id);
+    if (!target) return;
+    const value = (addedCopy[lang] || addedCopy.es)[key] || translations[lang][key];
+    if (value) target.textContent = value;
+  });
+}
+
 function setLanguage(lang) {
+  lang = translations[lang] ? lang : "es";
   document.getElementById("nav-home").textContent = translations[lang].home;
   document.getElementById("nav-status").textContent = translations[lang].status;
   document.getElementById("nav-services").textContent =
@@ -574,18 +761,12 @@ function setLanguage(lang) {
   document.getElementById("feature-1").innerHTML = translations[lang].feature1;
   document.getElementById("feature-2").textContent =
     translations[lang].feature2;
+  document.getElementById("feature-2-title").textContent =
+    translations[lang].feature2Title;
   document.getElementById("feature-3-title").textContent =
     translations[lang].feature3Title;
   document.getElementById("feature-3").textContent =
     translations[lang].feature3;
-  document.getElementById("feature-4-title").textContent =
-    translations[lang].feature4Title;
-  document.getElementById("feature-4").textContent =
-    translations[lang].feature4;
-  document.getElementById("feature-5-title").textContent =
-    translations[lang].feature5Title;
-  document.getElementById("feature-5").textContent =
-    translations[lang].feature5;
   document.getElementById("about-tagline").textContent =
     translations[lang].aboutTagline;
   document.getElementById("about-title").textContent =
@@ -689,6 +870,15 @@ function setLanguage(lang) {
       )
       .join("");
   }
+  applyAddedCopy(lang);
+  const seo = {
+    es: ["Soporte técnico y software en Rafaela | TecnoGestión JotaPe", "Reparación y soporte técnico para computadoras en Rafaela y la región. Software a medida y automatización para comercios, profesionales e instituciones."],
+    en: ["IT Support and Custom Software in Rafaela | TecnoGestión JotaPe", "Computer repair and IT support in Rafaela, Argentina. Custom software and automation for businesses and institutions."],
+    pt: ["Suporte técnico e software em Rafaela | TecnoGestión JotaPe", "Reparação e suporte técnico para computadores em Rafaela, Argentina. Software sob medida e automação para empresas e instituições."]
+  }[lang] || ["Soporte técnico y software en Rafaela | TecnoGestión JotaPe", "Reparación y soporte técnico para computadoras en Rafaela y la región. Software a medida y automatización para comercios, profesionales e instituciones."];
+  document.title = seo[0];
+  const descriptionMeta = document.querySelector('meta[name="description"]');
+  if (descriptionMeta) descriptionMeta.content = seo[1];
   document.documentElement.lang = lang;
   localStorage.setItem("language", lang);
 }

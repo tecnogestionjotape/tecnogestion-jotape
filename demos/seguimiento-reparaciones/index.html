@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Probá el seguimiento de una reparación con un identificador de demostración. Datos ficticios, sin conexión con órdenes reales.">
+  <meta name="robots" content="noindex,follow">
+  <title>Demo Seguimiento de Reparaciones | TecnoGestión JotaPe</title>
+  <link rel="stylesheet" href="../demo.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+<header class="demo-header">
+  <a class="demo-brand" href="../../index.html"><img src="../../img/logo-tecnogestion-jotape.webp" alt="TecnoGestión JotaPe"><span data-i18n="brand">DEMO · SEGUIMIENTO DE REPARACIONES<small>Consultá un estado de ejemplo con un DNI ficticio</small></span></a>
+  <nav aria-label="Idioma y navegación"><a href="../../index.html" data-i18n="back">Volver al sitio</a><a href="../control-vencimientos/" data-i18n="otherDemo">Demo de vencimientos</a><div class="language-buttons"><button data-lang="es" aria-label="Español">ES</button><button data-lang="en" aria-label="English">EN</button><button data-lang="pt" aria-label="Português">PT</button></div></nav>
+</header>
+<main class="demo-wrap">
+  <div class="demo-banner" role="note"><i aria-hidden="true">ⓘ</i><div><strong data-i18n="demoTitle">Entorno de demostración</strong><span data-i18n="demoNotice">Este recorrido usa datos ficticios y no consulta el sistema real ni ninguna planilla.</span></div></div>
+  <section class="demo-card" aria-labelledby="page-title">
+    <p class="demo-kicker" data-i18n="kicker">Seguimiento online</p>
+    <h1 class="demo-title" id="page-title" data-i18n="title">¿En qué estado está mi equipo?</h1>
+    <p class="demo-subtitle" data-i18n="subtitle">Ingresá el identificador de prueba para ver cómo se presenta el seguimiento de una reparación. No uses tu DNI o CUIT real.</p>
+    <form id="lookup-form" style="margin-top:22px">
+      <div class="field"><label for="demo-id" data-i18n="idLabel">DNI ficticio de prueba</label><input id="demo-id" name="demo-id" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="00000000" aria-describedby="sample-hint"></div>
+      <p class="muted" id="sample-hint"><span data-i18n="sampleHint">DNI de demostración:</span> <code>00000000</code></p>
+      <div class="actions"><button class="button button-primary" type="submit" data-i18n="lookup">Consultar</button><button class="button button-secondary" type="button" id="fill-sample" data-i18n="fillSample">Completar dato de prueba</button></div>
+    </form>
+    <p class="notice" id="lookup-message" role="status" hidden></p>
+    <section id="results" aria-live="polite" hidden></section>
+  </section>
+  <section class="demo-card" style="margin-top:18px" aria-labelledby="process-title">
+    <p class="demo-kicker" data-i18n="caseKicker">Información para clientes</p>
+    <h2 id="process-title" class="demo-title" style="font-size:1.3rem" data-i18n="processTitle">El seguimiento es solo una parte del servicio</h2>
+    <p class="demo-subtitle" data-i18n="processText">Si necesitás reparar un equipo, escribime para coordinar la recepción y contame qué sucede. El estado real se consulta en el portal de clientes.</p>
+    <div class="actions"><a class="button button-primary" href="https://wa.me/5493492664153?text=Hola%2C%20quiero%20consultar%20por%20la%20reparaci%C3%B3n%20de%20un%20equipo." data-i18n="contact" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a><a class="button button-ghost" href="../../index.html#consulta-ot" data-i18n="realPortal">Ir al acceso real</a></div>
+  </section>
+</main>
+<footer class="demo-footer"><span data-i18n="footer">TecnoGestión JotaPe · Rafaela, Santa Fe</span> · <a href="../../privacidad.html" data-i18n="privacy">Privacidad</a> · <a href="../../index.html" data-i18n="back">Volver al sitio</a></footer>
+</body>
+</html>

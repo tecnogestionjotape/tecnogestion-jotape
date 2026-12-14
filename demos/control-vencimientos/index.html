@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo interactiva del sistema Control de Vencimientos para farmacias. Usa datos ficticios.">
+  <meta name="robots" content="noindex,follow">
+  <title>Demo Control de Vencimientos | TecnoGestión JotaPe</title>
+  <link rel="stylesheet" href="../demo.css">
+  <style>
+    .demo-header{background:#086b3b}.demo-kicker{color:#087e42}.tabs button[aria-selected="true"]{color:#087e42}.demo-banner{background:#f1fbf5;border-color:#c8e8d3;color:#345545}.demo-banner i{color:#087e42}
+  </style>
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+<header class="demo-header">
+  <a class="demo-brand" href="../../index.html"><img src="../../img/logo-tecnogestion-jotape.webp" alt="TecnoGestión JotaPe"><span data-i18n="brand">DEMO · CONTROL DE VENCIMIENTOS<small>Un ejemplo de seguimiento para farmacias</small></span></a>
+  <nav aria-label="Idioma y navegación"><a href="../../index.html" data-i18n="back">Volver al sitio</a><a href="../seguimiento-reparaciones/" data-i18n="otherDemo">Demo de reparaciones</a><div class="language-buttons"><button data-lang="es" aria-label="Español">ES</button><button data-lang="en" aria-label="English">EN</button><button data-lang="pt" aria-label="Português">PT</button></div></nav>
+</header>
+<main class="demo-wrap">
+  <div class="demo-banner" role="note"><i class="fa-solid fa-circle-info" aria-hidden="true">ⓘ</i><div><strong data-i18n="demoTitle">Entorno de demostración</strong><span data-i18n="demoNotice">Todos los productos, códigos y fechas son ficticios. Los cambios quedan solo en este navegador; no se envía ni guarda información en una farmacia real.</span></div></div>
+  <p class="notice" id="global-message" role="status" hidden></p>
+  <section class="demo-card" aria-labelledby="page-title">
+    <p class="demo-kicker" data-i18n="kicker">Farmacias · Control simple</p>
+    <h1 class="demo-title" id="page-title" data-i18n="title">Control de Vencimientos</h1>
+    <p class="demo-subtitle" data-i18n="subtitle">Registrá un producto y su fecha de vencimiento. Después podés encontrarlo por código, nombre o período, o revisar el listado completo.</p>
+    <div class="tabs" role="tablist" aria-label="Secciones del sistema">
+      <button type="button" role="tab" id="tab-new" aria-controls="panel-new" aria-selected="true" data-i18n="tabNew">Nuevo</button>
+      <button type="button" role="tab" id="tab-search" aria-controls="panel-search" aria-selected="false" data-i18n="tabSearch">Buscar</button>
+      <button type="button" role="tab" id="tab-list" aria-controls="panel-list" aria-selected="false" data-i18n="tabList">Listado</button>
+    </div>
+    <section class="panel" id="panel-new" role="tabpanel" aria-labelledby="tab-new">
+      <form id="product-form">
+        <div class="form-grid">
+          <div class="field full"><label for="code" data-i18n="barcode">Código de barras (podés escribirlo)</label><input id="code" name="code" maxlength="32" autocomplete="off" placeholder="DEMO-1004" data-i18n-placeholder="codePlaceholder"></div>
+          <div class="field full"><label for="name"><span data-i18n="productName">Nombre del producto</span> *</label><input id="name" name="name" required maxlength="100" autocomplete="off" placeholder="Producto ficticio" data-i18n-placeholder="namePlaceholder"></div>
+          <div class="field"><label for="expiry"><span data-i18n="expiryDate">Vencimiento (mes y año)</span> *</label><input id="expiry" name="expiry" type="month" required></div>
+          <div class="field"><label for="observations" data-i18n="observations">Observaciones</label><input id="observations" name="observations" maxlength="180" placeholder="Opcional" data-i18n-placeholder="observationsPlaceholder"></div>
+        </div>
+        <div class="actions"><button class="button button-primary" type="submit" data-i18n="save">Guardar en esta demo</button><button class="button button-ghost" type="reset" data-i18n="clear">Limpiar</button></div>
+        <p class="notice" id="form-message" role="status" hidden></p>
+      </form>
+    </section>
+    <section class="panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search" hidden>
+      <div class="filter-row">
+        <div class="field"><label for="search-code" data-i18n="searchCode">Código</label><input id="search-code" autocomplete="off" placeholder="Escribí el código" data-i18n-placeholder="searchCodePlaceholder"></div>
+        <div class="field"><label for="search-name" data-i18n="searchName">Nombre</label><input id="search-name" autocomplete="off" placeholder="Escribí el nombre" data-i18n-placeholder="searchNamePlaceholder"></div>
+        <div class="field"><label for="search-from" data-i18n="fromMonth">Vencimiento desde</label><input id="search-from" type="month"></div>
+        <div class="field"><label for="search-to" data-i18n="toMonth">Vencimiento hasta</label><input id="search-to" type="month"></div>
+      </div>
+      <div class="actions"><button class="button button-primary" type="button" id="search-submit" data-i18n="search">Buscar</button><button class="button button-ghost" type="button" id="search-clear" data-i18n="clearFilters">Limpiar filtros</button></div>
+      <div class="table-wrap"><table><thead><tr><th data-i18n="thCode">Código</th><th data-i18n="thName">Nombre</th><th data-i18n="thExpiry">Vencimiento</th><th data-i18n="thNotes">Observaciones</th></tr></thead><tbody id="search-results"></tbody></table></div>
+      <p class="empty" id="search-empty" data-i18n="searchPrompt">Completá un dato o un período y tocá “Buscar”.</p>
+    </section>
+    <section class="panel" id="panel-list" role="tabpanel" aria-labelledby="tab-list" hidden>
+      <div class="field"><label for="list-filter" data-i18n="filterList">Filtrar en el listado</label><input id="list-filter" type="search" autocomplete="off" placeholder="Código, nombre u observaciones" data-i18n-placeholder="filterPlaceholder"></div>
+      <div class="table-wrap"><table><thead><tr><th data-i18n="thCode">Código</th><th data-i18n="thName">Nombre</th><th data-i18n="thExpiry">Vencimiento</th><th data-i18n="thNotes">Observaciones</th></tr></thead><tbody id="list-results"></tbody></table></div>
+      <p class="empty" id="list-empty" hidden data-i18n="noResults">No hay productos que coincidan.</p>
+      <div class="actions"><button class="button button-ghost" type="button" id="reset-demo" data-i18n="reset">Restablecer datos de ejemplo</button></div>
+    </section>
+  </section>
+  <section class="demo-card" style="margin-top:18px" aria-labelledby="demo-benefit-title">
+    <p class="demo-kicker" data-i18n="caseKicker">Caso real · Farmacia Marconetti · Vila</p>
+    <h2 class="demo-title" id="demo-benefit-title" style="font-size:1.35rem" data-i18n="caseTitle">Un registro pensado para localizar fechas sin revisar planillas a mano.</h2>
+    <p class="demo-subtitle" data-i18n="caseText">Esta muestra enseña carga, búsqueda y listado. El caso real corresponde a la implementación usada por la farmacia; esta demo no se conecta a sus datos.</p>
+    <div class="actions"><a class="button button-primary" href="https://wa.me/5493492664153?text=Hola%2C%20quiero%20consultar%20por%20el%20sistema%20Control%20de%20Vencimientos." data-i18n="contact" target="_blank" rel="noopener noreferrer">Consultar por una solución similar</a></div>
+  </section>
+</main>
+<footer class="demo-footer"><span data-i18n="footer">TecnoGestión JotaPe · Rafaela, Santa Fe</span> · <a href="../../privacidad.html" data-i18n="privacy">Privacidad</a> · <a href="../../index.html" data-i18n="back">Volver al sitio</a></footer>
+</body>
+</html>
