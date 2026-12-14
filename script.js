@@ -99,6 +99,8 @@ const translations = {
     swDesc:
       'Junto a <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, diseñamos y desarrollamos soluciones de software completamente a medida. Eliminamos las tareas repetitivas, automatizamos procesos y liberamos a tu equipo para que pueda enfocarse en lo que realmente importa: hacer crecer tu negocio.',
     swAppsTitle: "Algunos de nuestros desarrollos",
+    swEducationTitle: "Software para instituciones educativas",
+    swBusinessTitle: "Software para empresas o comercios",
     appName1: "Sistema de Órdenes de Trabajo",
     appBadge1: "Talleres de reparación",
     appDesc1:
@@ -224,6 +226,8 @@ const translations = {
     swDesc:
       'Together with <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, we design and develop fully customized software solutions. We eliminate repetitive tasks, automate processes and free your team to focus on what really matters: your business growth.',
     swAppsTitle: "Some of our developments",
+    swEducationTitle: "Software for educational institutions",
+    swBusinessTitle: "Software for businesses and shops",
     appName1: "Work Order Management System",
     appBadge1: "Repair workshops",
     appDesc1:
@@ -349,6 +353,8 @@ const translations = {
     swDesc:
       'Junto com <a href="https://ujautomatizaciones.com.ar" target="_blank">UJ Automatizaciones</a>, projetamos e desenvolvemos soluções de software totalmente personalizadas. Eliminamos tarefas repetitivas, automatizamos processos e liberamos sua equipe para focar no que realmente importa: fazer seu negócio crescer.',
     swAppsTitle: "Alguns dos nossos desenvolvimentos",
+    swEducationTitle: "Software para instituições de ensino",
+    swBusinessTitle: "Software para empresas ou comércios",
     appName1: "Sistema de Ordens de Serviço",
     appBadge1: "Oficinas de reparo",
     appDesc1:
@@ -507,6 +513,10 @@ function setLanguage(lang) {
   document.getElementById("sw-desc").innerHTML = translations[lang].swDesc;
   document.getElementById("sw-apps-title").textContent =
     translations[lang].swAppsTitle;
+  document.getElementById("sw-education-title").textContent =
+    translations[lang].swEducationTitle;
+  document.getElementById("sw-business-title").textContent =
+    translations[lang].swBusinessTitle;
   document.getElementById("app-name-1").textContent =
     translations[lang].appName1;
   document.getElementById("app-badge-1").textContent =
