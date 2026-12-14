@@ -63,3 +63,6 @@
 - Para inglés y portugués, el acrónimo y su expansión se adaptan al idioma: **T.M.S. — Teacher Management System** y **S.G.D. — Sistema de Gestão Docente**.
 - Se conserva el enlace a la DEMO, la descripción, el badge y el resto del contenido.
 - Actualizada la versión de caché del JavaScript.
+
+
+- Se preserva el salto de línea entre la sigla y el nombre completo de Si.G.D., igual que en las tarjetas S.I.M.E. y Si.R.A.; actualizado el caché de estilos.
